@@ -1,0 +1,13 @@
+numero,nombre,pie,accion,duracion,detalles,tipo
+1,Comienzo ,Cuando estén colocados,Reproducir audio saopaulo.mp3 y encender luz ambiente noche ,24,"Se colocan en oscuro, empieza el audio saopaulo.mp3 y se enciende la luz ambiente de noche de golpe ",a
+2,Fila,24 segundos después de #1,Oscuro,2,Las intérpretes rompen la posición de fila horizontal  y se produce un oscuro,l
+3,Romper fila ,2 segundos después de #2,Encender luz ambiente noche ,54,Las intérpretes rompen la posición de fila vertical y se enciende la luz ambiente noche progresivamente,l
+4,Quitar camisetas ,01:20.000,Encender ambiente rojo ,34,Se enciende la luz ambiente rojo mientras que las intérpretes se quitan la camiseta ,l
+5,Caminata ,01:54.000,Oscuro,3,Se apagan todas las luces ,l
+6,Barra,01:57.000,Encender luz ambiente noche,38,Las intérpretes empiezan a bailar con la barra y se enciende la luz de ambiente noche progresivamente,l
+7,Momento discoteca,02:35.000,Encender y apagar luces continuamente,15,Encender y apagar luces continuamente para crear efecto discoteca ,l
+8,Coreo ,02:50.000,Encender luz ambiente noche ,24,Se enciende la luz ambiente noche ,l
+9,Andada por público ,03:14.000,Encender ambiente rojo ,27,Se enciende la luz ambiente rojo cuando las intérpretes andan por el público,l
+10,Vuelta al centro ,03:41.000,Oscuro,3,Se apagan todas las luces ,l
+11,Final épico,03:44.000,Encender y apagar luces continuamente,30,Encender y apagar luces continuamente para crear efecto discoteca ,l
+12,Oscuro para saludos,Cuando acabe la música,Oscuro,5,Oscuro ,l

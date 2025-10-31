@@ -1,0 +1,182 @@
+[
+  {
+    "numero": "#",
+    "nombre": "Nombre",
+    "pie": "Pie",
+    "accion": "Acción",
+    "duracion": 0,
+    "detalles": "Detalles",
+    "tipo": "type"
+  },
+  {
+    "numero": "1",
+    "nombre": "Comienzo",
+    "pie": "Cuando estén colocadas",
+    "accion": " reproducir audio coreografía.mp3",
+    "duracion": 0,
+    "detalles": "Se colocan en oscuro y suena la canción de audio coreografía.mp3",
+    "tipo": "a"
+  },
+  {
+    "numero": "2",
+    "nombre": "Presentación Paula",
+    "pie": "Justo cuando suena audio y Paula empieza a bailar",
+    "accion": "luz roja iluminando solo a Paula",
+    "duracion": 4,
+    "detalles": "Una vez se reproduzca el audio, encender luz roja solo sobre Paula cuando empiece a bailar.",
+    "tipo": "l"
+  },
+  {
+    "numero": "3",
+    "nombre": "Presentación Marivi",
+    "pie": "Paula termina de bailar y empieza Marivi a bailar",
+    "accion": "se apaga luz roja de Paula y se enciende luz roja sobre Marivi",
+    "duracion": 4,
+    "detalles": "Se apaga la luz roja de Paula para encender luz roja sobre Marivi cuando empiece a bailar.",
+    "tipo": "l"
+  },
+  {
+    "numero": "4",
+    "nombre": "Presentación Isabeau",
+    "pie": "Marivi termina de bailar y empieza Isabeau a bailar",
+    "accion": "se apaga lus roja de Marivi y se enciende luz roja sobre Isabeau",
+    "duracion": 4,
+    "detalles": "Se apaga la luz roja de Marivi para encender luz roja sobre Isabeau cuando empiece a bailar.",
+    "tipo": "l"
+  },
+  {
+    "numero": "5",
+    "nombre": "Presentación Angelica",
+    "pie": "Isabeau termina de bailar y empieza Angelica a bailar",
+    "accion": "se apga luz roja de Isabeau y se enciende luz roja sobre Angelica",
+    "duracion": 4,
+    "detalles": "Se apaga la luz roja de Isabeau para encender luz roja sobre Angelica cuando empiece a bailar.",
+    "tipo": "l"
+  },
+  {
+    "numero": "6",
+    "nombre": "Presentación Julia",
+    "pie": "Angelica termina de bailar y empieza Julia a bailar",
+    "accion": "se apaga luz roja de Angelica y se enciende luz roja sobre Julia",
+    "duracion": 4,
+    "detalles": "Se apaga la luz roja de Angelica para encender luz roja sobre Julia cuando empiece a bailar.",
+    "tipo": "l"
+  },
+  {
+    "numero": "7",
+    "nombre": "Baile conjunto fuerte",
+    "pie": "19seg",
+    "accion": "se apaga luz roja de Julia y se enciende luz blanca para todas",
+    "duracion": 14,
+    "detalles": "Se apaga luz roja de Julia para encender luz blanca cuando empiecen todas a bailar.",
+    "tipo": "l"
+  },
+  {
+    "numero": "8",
+    "nombre": "Momentos poses",
+    "pie": "33seg",
+    "accion": "se apaga luz blanca y se enciende luz roja general para todas",
+    "duracion": 11,
+    "detalles": "se apaga luz blanca para encender luz roja para todas.",
+    "tipo": "l"
+  },
+  {
+    "numero": "9",
+    "nombre": "Baile conjunto fuerte 2",
+    "pie": "44seg",
+    "accion": "se apaga luz roja y se enciende luz blanca general para todas",
+    "duracion": 14,
+    "detalles": "se apaga luz roja y se enciende luz blanca en general para todas",
+    "tipo": "l"
+  },
+  {
+    "numero": "10",
+    "nombre": "Apagón",
+    "pie": "58seg",
+    "accion": "se apagan todas las luces y se queda oscuro",
+    "duracion": 2,
+    "detalles": "se apagan todas las luces y se queda oscuro",
+    "tipo": "l"
+  },
+  {
+    "numero": "11",
+    "nombre": "Música tranquila",
+    "pie": "1min y 02seg",
+    "accion": "se enciende progresivamente luz ámbar general",
+    "duracion": 20,
+    "detalles": "se enciende luz ámbar progresivamente.",
+    "tipo": "l"
+  },
+  {
+    "numero": "12",
+    "nombre": "Apagón 2",
+    "pie": "1min y 22seg",
+    "accion": "se apagan todas las luces y se queda oscuro",
+    "duracion": 5,
+    "detalles": "se apagan todas las luces y se queda totalmente oscuro.",
+    "tipo": "l"
+  },
+  {
+    "numero": "13",
+    "nombre": "Baile conjunto chill",
+    "pie": "1min y 29seg",
+    "accion": "se enciende luz blanca general",
+    "duracion": 72,
+    "detalles": "se enciende luz blanca general",
+    "tipo": "l"
+  },
+  {
+    "numero": "14",
+    "nombre": "Momento sexi y canones",
+    "pie": "2min y 41seg",
+    "accion": "se apaga luz blanca general y se enciende luz roja general",
+    "duracion": 21,
+    "detalles": "se apaga luz blanca general para encender luz roja general.",
+    "tipo": "l"
+  },
+  {
+    "numero": "15",
+    "nombre": "Baile conjunto chill 2",
+    "pie": "3min y 02seg",
+    "accion": "se apaga luz roja general para encender luz blanca general",
+    "duracion": 22,
+    "detalles": "se apaga luz roja general para encender luz blanca general.",
+    "tipo": "l"
+  },
+  {
+    "numero": "16",
+    "nombre": "Apagón 2",
+    "pie": "3min y 24seg",
+    "accion": "se apagan todas las luces y se queda oscuro",
+    "duracion": 1,
+    "detalles": "se apagan todas las luces y se queda oscuro, como si fuese un apaga y enciende rápido",
+    "tipo": "l"
+  },
+  {
+    "numero": "17",
+    "nombre": "Baile conjunto chill 3",
+    "pie": "3min y 25seg",
+    "accion": "se enciende progresivamente luz ámbar general",
+    "duracion": 18,
+    "detalles": "se enciende progresivamente luz ámbar.",
+    "tipo": "l"
+  },
+  {
+    "numero": "18",
+    "nombre": "Caminata a círculo",
+    "pie": "3min y 43sg",
+    "accion": " se va apagando progresivamente luz ámbar general pero se queda luz en forma de círculo en el centro",
+    "duracion": 15,
+    "detalles": "se va apagando progresivamente luz ámbar general, pero se queda luz ámbar en forma de círculo en el centro del escenario.",
+    "tipo": "l"
+  },
+  {
+    "numero": "19",
+    "nombre": "Final",
+    "pie": "3min y 58sg",
+    "accion": "se va apagando progresivamente luz en forma de círculo del centro.",
+    "duracion": 13,
+    "detalles": "se va apagando progresivamente luz en forma de círculo del centro.",
+    "tipo": "l"
+  }
+]

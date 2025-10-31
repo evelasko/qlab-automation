@@ -1,0 +1,19 @@
+{
+  "name": "qlab",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "JSON to Qlab Cues.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "csv-writer": "^1.6.0",
+    "run-applescript": "^7.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0"
+  }
+}

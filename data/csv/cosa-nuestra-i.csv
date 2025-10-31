@@ -1,0 +1,6 @@
+numero,nombre,pie,accion,duracion,detalles,tipo
+1,Intro,Nada ni nadie en escena,"Encender progresivamente luz tenua cálida, con mayor intensidad en el centro del escenario",5,El objetivo es iluminar la escena para empezar a colocar elementos,l
+2,Colocación,Nada ni nadie en escena,Reproducir COLOCACIÓN.mp3,1,"Los intérpretes entrarán a colocar los elementos en escena (mesa, dos sillas, otros pequeños elementos...)",a
+3,Inicio ,Termina COLOCACIÓN.mp3 y la escenografía e intérpretes están colocados,Reproducir COSANUESTRA.mp3,1,Comienza la pieza,a
+4,Final,Termina COSANUESTRA.mp3,Apagar progresivamente luz tenua cálida a oscuro,5,Termina la pieza,l
+5,Saludo,3 segundos después del oscuro,Encender luz ambiente natural,1,Intérpretes saludan y se van,l

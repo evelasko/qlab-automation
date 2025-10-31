@@ -1,0 +1,389 @@
+[
+  {
+    "numero": "#",
+    "nombre": "Nombre",
+    "pie": "Pie",
+    "accion": "Acción",
+    "duracion": 0,
+    "detalles": "Detalles",
+    "tipo": "type"
+  },
+  {
+    "numero": "1",
+    "nombre": "PREVIO",
+    "pie": "LOS INTÉRPRETES SE COLOCAN",
+    "accion": "OSCURO \"NO TOTAL\"",
+    "duracion": 40,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "2",
+    "nombre": "COMIENZO",
+    "pie": "El \"PERIODISTA\" se coloca ",
+    "accion": "COMIENZA A BAÑARSE EL ESCENARIO CON \"FADE IN \"- LUZ CÁLIDA\"",
+    "duracion": 5,
+    "detalles": "Se coloca en oscuro y comienza el audio \"INTRODUCCIÓN\"",
+    "tipo": "l"
+  },
+  {
+    "numero": "3",
+    "nombre": "PRIMERA MÚSICA // \"AUTOMATIZADO TODA LA INTR, SON LAS PAUTAS PARA AUTOMATIZARLO\" ",
+    "pie": "El \"PERIODISTA\" comienza a tirar periódicos",
+    "accion": "Reproducir audio \"INTRODUCCIÓN\"",
+    "duracion": 34,
+    "detalles": "Continúa el FADE IN: Progresivamente se enciende la luz en un ambiente ambar como luz de día",
+    "tipo": "a"
+  },
+  {
+    "numero": "4",
+    "nombre": "INTR. PRIMER CAMBIO",
+    "pie": "El \"PERIODISTA\" tira los periódicos en el escenario",
+    "accion": "BLACK OUT ",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "5",
+    "nombre": "INTR. SEGUNDO CAMBIO",
+    "pie": "El \"PERIODISTA\" ha salido",
+    "accion": "Se ilumina un CENITAL LATERAL IZQUIERDO (visión desde el público) donde se ve una sábana",
+    "duracion": 3,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "6",
+    "nombre": "INTR. TERCER CAMBIO",
+    "pie": "OSCURIDAD TOTAL",
+    "accion": "BLACK OUT",
+    "duracion": 2,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "7",
+    "nombre": "INTR. CUARTO CAMBIO",
+    "pie": "Sonido del segundo latido \"LATIDO\"",
+    "accion": "Se ilumina un CENITAL CENTRAL (visión desde el público) donde se ven dos intérpretes de espaldas",
+    "duracion": 3,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "8",
+    "nombre": "INTR.QUINTO CAMBIO",
+    "pie": "OSCURIDAD TOTAL",
+    "accion": "BLACK OUT",
+    "duracion": 2,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "9",
+    "nombre": "INTR.SEXTO CAMBIO",
+    "pie": "Sonido del tercer latido \"LATIDO\"",
+    "accion": "Se ilumina el CENITAL LATERAL IZQUIERDO (visión desde el público) donde se ve una sábana",
+    "duracion": 3,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "10",
+    "nombre": "INTR.SEPTIMO CAMBIO",
+    "pie": "OSCURIDAD TOTAL",
+    "accion": "BLACK OUT",
+    "duracion": 2,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "11",
+    "nombre": "INTR.OCTAVO CAMBIO",
+    "pie": "Sonido del cuarto latido \"LATIDO\"",
+    "accion": "Se ilumina un CENITAL CENTRAL (visión desde el público) donde se ven dos intérpretes de espaldas",
+    "duracion": 3,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "12",
+    "nombre": "INTR.NOVENO CAMBIO",
+    "pie": "OSCURIDAD TOTAL",
+    "accion": "BLACK OUT",
+    "duracion": 3,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "13",
+    "nombre": "INTR.DECIMO CAMBIO",
+    "pie": "Sale del lateral derecho la \"NADADORA\"",
+    "accion": "\"FADE IN\" LUZ FRÍA en la línea primera del escenario",
+    "duracion": 17,
+    "detalles": "Progresivamente se enciende la luz que baña solo la parte delantera del escenario",
+    "tipo": "l"
+  },
+  {
+    "numero": "14",
+    "nombre": "INTR.UNDÉCIMO CAMBIO",
+    "pie": "Cuando la \"NADADORA\" vuelva al sitio del que salió",
+    "accion": "La LUZ FRÍA ahora se convierte en CÁLIDA en la línea primera del escenario",
+    "duracion": 17,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "15",
+    "nombre": "1ra ESC. PRIMER CAMBIO",
+    "pie": "\"MARIO\" DICE: SE ILUMINA CENITAL EN C Y L",
+    "accion": "Se ilumina el CENITAL CENTRAL (visión desde el público) donde se ven dos intérpretes de espaldas",
+    "duracion": 1,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "16",
+    "nombre": "1ra ESC. SEGUNDO CAMBIO",
+    "pie": "\"MARIO\" DICE: BLACK OUT",
+    "accion": "Se apaga el CENITAL CENTRAL (visión desde el público) donde se ven dos intérpretes de espaldas",
+    "duracion": 1,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "17",
+    "nombre": "1ra ESC. TERCER CAMBIO",
+    "pie": "\"MARIO\" DICE: LUZ",
+    "accion": "Se ilumina el CENITAL CENTRAL (visión desde el público) donde se ven dos intérpretes de espaldas",
+    "duracion": 1,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "18",
+    "nombre": "1ra ESC. CUARTO CAMBIO",
+    "pie": "\"MARIO\" DICE: \"El escenario comienza a bañarse por la luz\".",
+    "accion": "Progresivamente el escenario se llena de luz cálida desde el CENITAL CENTRAL.",
+    "duracion": 30,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "19",
+    "nombre": "1ra ESC. QUINTOCAMBIO:         EFECTO DE SONIDO WUU",
+    "pie": "\"MARIO\" DICE:- se escucha ¨un sonido de WUU\" ",
+    "accion": "Reproducir audio \"WUU. EFECTO DE SONIDO\"",
+    "duracion": 3,
+    "detalles": "",
+    "tipo": "a"
+  },
+  {
+    "numero": "20",
+    "nombre": "1ra ESC. SEXTO CAMBIO",
+    "pie": "\"MARIO\" DICE: La luz se va centrando en un foco central-",
+    "accion": "La luz que llenaba el escenario vuelve al CENITAL CENTRAL.",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "21",
+    "nombre": "1ra ESC. SÉPTIMOCAMBIO:  EFECTO DE SONIDO OOO",
+    "pie": "\"MARIO\" DICE:-suena un /\"oooo\"/- ",
+    "accion": "Reproducir audio \"OOO. EFECTO DE SONIDO\"",
+    "duracion": 3,
+    "detalles": "",
+    "tipo": "a"
+  },
+  {
+    "numero": "22",
+    "nombre": "1ra ESC. OCTAVO CAMBIO",
+    "pie": "Cuando las intérpretes comienzan a GIRAR",
+    "accion": "Progresivamente el escenario se llena de luz cálida desde el CENITAL CENTRAL.",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "23",
+    "nombre": "1ra ESC. NOVENOCAMBIO:  EFECTO DE SONIDO \"APLAUSOS\"",
+    "pie": "\"MARIO\" DICE: \"y suenan unos aplausos.\"",
+    "accion": "Reproducir audio \"APLAUSOS. EFECTO DE SONIDO\"",
+    "duracion": 6,
+    "detalles": "",
+    "tipo": "a"
+  },
+  {
+    "numero": "24",
+    "nombre": "1ra ESC. DÉCIMO CAMBIO",
+    "pie": "\"MARIO\" DICE: - Se va apagando la luz del escenario de forma gradual.",
+    "accion": "La intensidad de la luz del escenario baja",
+    "duracion": 60,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "25",
+    "nombre": "1ra ESC. UNDÉCIMOCAMBIO:MÚSICA \"YA TIENES CON QUIEN CONTAR\"",
+    "pie": "\"CRIS\" DICE: \"Se escucha a Lara\"",
+    "accion": "Reproducir audio \"YA TIENES CON QUIEN CONTAR\"",
+    "duracion": 17,
+    "detalles": "",
+    "tipo": "a"
+  },
+  {
+    "numero": "26",
+    "nombre": "1ra ESC. DUODÉCIMO CAMBIO",
+    "pie": "Conforme se escucha \"loleilolo\"",
+    "accion": "Se va apagando la luz de forma gradual \"FADE OUT\" a un oscuro \"no total\"",
+    "duracion": 17,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "27",
+    "nombre": "TRANSICIÓN",
+    "pie": "",
+    "accion": "Los intérpretes se vuelven a colocar en el oscuro \"no total\"",
+    "duracion": 30,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "28",
+    "nombre": "2da ESC. PRIMER CAMBIO",
+    "pie": "MARIO TOCA LA BATERIA",
+    "accion": "Se ilumina un CENITAL CENTRAL (visión desde el público) donde se ven dos intérpretes de espaldas",
+    "duracion": 3,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "29",
+    "nombre": "2da ESC. SEGUNDO CAMBIO",
+    "pie": "",
+    "accion": "BLACK OUT",
+    "duracion": 4,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "30",
+    "nombre": "2da ESC. TERCER CAMBIO",
+    "pie": "MARIO TOCA LA BATERIA",
+    "accion": "Se ilumina un CENITAL LATERAL IZQUIERDO (visión desde el público) donde se ve a MARIO CON LA BATERIA",
+    "duracion": 3,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "31",
+    "nombre": "2da ESC. CUARTO CAMBIO",
+    "pie": "",
+    "accion": "BLACK OUT",
+    "duracion": 3,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "32",
+    "nombre": "2da ESC. QUINTO CAMBIO",
+    "pie": "Después de la CUE anterior",
+    "accion": "COMIENZA A BAÑARSE EL ESCENARIO CON \"FADE IN \"- LUZ CÁLIDA\"",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "33",
+    "nombre": "2da ESC. SEXTO CAMBIO: MÚSICA \"FRAN\"",
+    "pie": "Las dos intérpretes quedan en CAMBRÉ DE ESPALDAS",
+    "accion": "Reproducir audio \"FRAN\"",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "a"
+  },
+  {
+    "numero": "34",
+    "nombre": "2da ESC. OCTAVO CAMBIO",
+    "pie": "Las dos intérpretes con la BOCA ABIERTA",
+    "accion": "PARPADEO DE LUCES",
+    "duracion": 10,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "35",
+    "nombre": "2da ESC. NOVENO CAMBIO: MÚSICA \"PASARÁN MÁS DE MIL AÑOS\"",
+    "pie": "\"LA NADADORA\" queda con la BOCA ABIERTA MIRANDO AL PÚBLICO",
+    "accion": "Reproducir MÚSICA \"PASARÁN MÁS DE MIL AÑOS\"",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "a"
+  },
+  {
+    "numero": "36",
+    "nombre": "2da ESC. DÉCIMO CAMBIO",
+    "pie": "Al reproducir MÚSICA \"PASARÁN MÁS DE MIL AÑOS\"",
+    "accion": "Se va apagando la luz de forma gradual \"FADE OUT\" a un oscuro \"no total\" > CUANDO LAS INTÉRPRETES SALGAN",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "37",
+    "nombre": "TRANSICIÓN",
+    "pie": "",
+    "accion": "Los intérpretes se vuelven a colocar en el oscuro \"no total\"",
+    "duracion": 30,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "38",
+    "nombre": "3ra ESC. PRIMER CAMBIO",
+    "pie": "Los intérpretes están colocados",
+    "accion": "Reproducir MÚSICA \"wild and untamed thing\"",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "a"
+  },
+  {
+    "numero": "39",
+    "nombre": "3ra ESC. SEGUNDO CAMBIO",
+    "pie": "Al reproducir MÚSICA \"wild and untamed thing\"",
+    "accion": "Se ilumina un CENITAL CENTRAL al fondo del escenario",
+    "duracion": 4,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "40",
+    "nombre": "3ra ESC. TERCER CAMBIO",
+    "pie": "Despúes del CENITAL CENTRAL",
+    "accion": "Se iluminan DOS CENITALES LATERALES ",
+    "duracion": 3,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "41",
+    "nombre": "3ra ESC. CUARTO CAMBIO",
+    "pie": "Después de los TRES CENITALES",
+    "accion": "Se ilumina progresivamente el escenario \"FADE IN\" con luz cálida",
+    "duracion": 40,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "42",
+    "nombre": "3ra ESC. QUINTO CAMBIO: FINAL",
+    "pie": "La música se cortará",
+    "accion": "BLACK OUT ",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "l"
+  }
+]

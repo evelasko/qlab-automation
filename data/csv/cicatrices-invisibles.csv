@@ -1,0 +1,42 @@
+numero,nombre,pie,accion,duracion,detalles,tipo
+1,Comienzo,Cuando estén colocadas,Reproducir audio AUD-202410...002_1.mp3,0,Se colocan en oscuro debajo de la tela y comienza a sonar la música del archivo.,a
+2,Movimiento de tela,Al comenzar el audio,Luz convencional ascendiendo,20,Comienzan a moverse dentro de la tela,l
+3,Secuencia de manos y tela ,00:30.700,Luz azul general y se apaga la luz convencional,0,"La luz azul se enciende de golpe cuando sacan las manos, y la luz convencional se apaga a la vez.",l
+4,Transición,01:22.862,Contra luz azul (si es necesario convencional),0,Contra luz para el cambio de posiciones ,l
+5,1º grupo,01:32.624,Luz general zul oscuro ,0,,l
+6,Unión todas,01:48.400,Aclarar las luces azules,4,Cuando se unen todas se empieza aclarar las luces,l
+7,Pasillo,,Luces se quedan igual,0,,l
+8,2º grupo ,02:18.717,Luz cambiando a lila intenso,10,Cuando se van un grupo hacia atras y el otro baila las luces van cambiando de color,l
+9,Transición de tela vertical,02:30.130,Luz lila oscuro en contra luz,0,Cuando pasan la tela hacia delante el grupo de atras y el otro grupo que bailaba van hacia atras,l
+10,Tela vertical,02:32.900,Luz general lila oscuro,0,,l
+11,Final tela,02:49.000,Apagón,0,,l
+12,Final tela,02:51.000,Encender luz general lila oscuro,0,,l
+13,Final tela,02:53.100,"Se va desvaneciendo la luz, fade out",2,"Se apaga la luz rápido, y salen de escena las de la tela ",l
+14,Cambio de tela a máscara,02:55.120,Oscuro ,0,,l
+15,Comienzo de máscaras ,02:58.900,"Luz general roja, fade in",5,"Grupo 2 de chicas están en el centro, colocadas mientras que se va encendiendo la luz ",l
+16,Comienzo de máscaras ,03:06.125,"Luz cenital convencional centro, sigue luz general roja ",4,Luz general roja se mantiene y se va encendiendo el cenital,l
+17,Comienzo de máscaras ,03:22.580,"Se apaga luz cenital convencional centro, sigue luz general roja",0,De golpe se va la luz cenital ,l
+18,Acrobacia y cambios,03:27.050,Se enciende luz general convencional ,3,Se mantiene la luz general roja ,l
+19,Acrobacias y cambios,03:35.000,Se apaga luz general convencional ,4,Se mantiene la luz general roja,l
+20,Tríos ,03:38.768,Luz general roja más intensa ,0,"Sigue la misma luz pero cambia la intensidad, como a un rojo más oscuro ",l
+21,Corro,03:52.848,Contraluz roja,0,Cambia a contraluz para el corro,l
+22,Corro,03:55.006,Strobos,0,Strobos que acompañan al contraluz ,l
+23,Corro,03:57.365,Paran los strobos,0,,l
+24,Corro,03:58.980,Strobos,0,,l
+25,Corro,04:01.125,Paran strobos,0,Sigue contraluz roja ,l
+26,Duos,04:10.088,Luz general roja oscura ,0,Misma luz general roja intensa de antes ,l
+27,Final máscaras ,04:23.140,Fade out de luz general roja ,2,"Se va apagando, se acaba la música ",l
+28,Comienzo solo,Esperar 1 segundo ,Fade in de luz cenital convencional centro,8,"Sin música. Cuando se ha apagado las luces del todo y la música ha acabado, de seguido casi vuelve a encenderse",l
+29,Solo Alina,Cuando alina sube mano mano arriba y está de espaldas ,"Fade in contraluz convencional, se apaga luz cenital convencional centro",3,Justo antes de caer al suelo,l
+30,Solo Alina ,Cuando se levanta ,"Fade out del contraluz, se enciende luz convencional general",4,"Cuando se levanta, cambió de luces",l
+31,Comienzo del final,Cuando agarra la máscara ,luz convencional general muy poca intensidad,3,Como un fade out pero sin llegar a pagarse,l
+32,Comienzo del final,Cuando agarra la máscara ,Reproducir audio Experience (Piano & violin Versión),0,A la misma vez que la luz ,a
+33,Primera parte,00:32.918,Vuelve la luz general convencional a encenderse del todo,25,Vuelve pero lentamente ,l
+34,Segunda parte,01:14.479,"Luz convencional general sigue, fade out de luz general roja poca intensidad",10,Va apareciendo un poco de luz roja ,l
+35,Segunda parte ,01:24.987,"Fade out luz convencional general, luz general roja sigue",8,"Luz general convencional desaparece, luz general roja sigue y ya con un tono de rojo normal",l
+36,Tercera parte ,01:34.158,Solo luz general roja intensa,2,"Un rojo bastante intenso, oscuro",l
+37,Cuarta parte,02:31.984,Va bajando la intensidad de la luz general roja,7,Se queda con poca intensidad,l
+38,Canon,02:41.752,Fade in luz convencional general poca intensidad ,7,Va apareciendo poco a poco,l
+39,Canon,02:47.838,Fade out luz general roja ,2,Desaparece la luz roja,l
+40,Posición final ,03:01.317,"Fade in cenital centro, fade out luz general convencional ",5,Se cambia la luz general por el cenital centro ,l
+41,Final,03:09.584,Fade out cenital centro ,5,Se apaga la luz a la vez que la música termina ,l

@@ -1,0 +1,119 @@
+[
+  {
+    "numero": "#",
+    "nombre": "Nombre",
+    "pie": "Pie",
+    "accion": "Acción",
+    "duracion": 0,
+    "detalles": "Detalles",
+    "tipo": "type"
+  },
+  {
+    "numero": "1",
+    "nombre": "Comienzo ",
+    "pie": "Cuando estén colocados",
+    "accion": "Reproducir audio saopaulo.mp3 y encender luz ambiente noche ",
+    "duracion": 24,
+    "detalles": "Se colocan en oscuro, empieza el audio saopaulo.mp3 y se enciende la luz ambiente de noche de golpe ",
+    "tipo": "a"
+  },
+  {
+    "numero": "2",
+    "nombre": "Fila",
+    "pie": "24 segundos después de #1",
+    "accion": "Oscuro",
+    "duracion": 2,
+    "detalles": "Las intérpretes rompen la posición de fila horizontal  y se produce un oscuro",
+    "tipo": "l"
+  },
+  {
+    "numero": "3",
+    "nombre": "Romper fila ",
+    "pie": "2 segundos después de #2",
+    "accion": "Encender luz ambiente noche ",
+    "duracion": 54,
+    "detalles": "Las intérpretes rompen la posición de fila vertical y se enciende la luz ambiente noche progresivamente",
+    "tipo": "l"
+  },
+  {
+    "numero": "4",
+    "nombre": "Quitar camisetas ",
+    "pie": "01:20.000",
+    "accion": "Encender ambiente rojo ",
+    "duracion": 34,
+    "detalles": "Se enciende la luz ambiente rojo mientras que las intérpretes se quitan la camiseta ",
+    "tipo": "l"
+  },
+  {
+    "numero": "5",
+    "nombre": "Caminata ",
+    "pie": "01:54.000",
+    "accion": "Oscuro",
+    "duracion": 3,
+    "detalles": "Se apagan todas las luces ",
+    "tipo": "l"
+  },
+  {
+    "numero": "6",
+    "nombre": "Barra",
+    "pie": "01:57.000",
+    "accion": "Encender luz ambiente noche",
+    "duracion": 38,
+    "detalles": "Las intérpretes empiezan a bailar con la barra y se enciende la luz de ambiente noche progresivamente",
+    "tipo": "l"
+  },
+  {
+    "numero": "7",
+    "nombre": "Momento discoteca",
+    "pie": "02:35.000",
+    "accion": "Encender y apagar luces continuamente",
+    "duracion": 15,
+    "detalles": "Encender y apagar luces continuamente para crear efecto discoteca ",
+    "tipo": "l"
+  },
+  {
+    "numero": "8",
+    "nombre": "Coreo ",
+    "pie": "02:50.000",
+    "accion": "Encender luz ambiente noche ",
+    "duracion": 24,
+    "detalles": "Se enciende la luz ambiente noche ",
+    "tipo": "l"
+  },
+  {
+    "numero": "9",
+    "nombre": "Andada por público ",
+    "pie": "03:14.000",
+    "accion": "Encender ambiente rojo ",
+    "duracion": 27,
+    "detalles": "Se enciende la luz ambiente rojo cuando las intérpretes andan por el público",
+    "tipo": "l"
+  },
+  {
+    "numero": "10",
+    "nombre": "Vuelta al centro ",
+    "pie": "03:41.000",
+    "accion": "Oscuro",
+    "duracion": 3,
+    "detalles": "Se apagan todas las luces ",
+    "tipo": "l"
+  },
+  {
+    "numero": "11",
+    "nombre": "Final épico",
+    "pie": "03:44.000",
+    "accion": "Encender y apagar luces continuamente",
+    "duracion": 30,
+    "detalles": "Encender y apagar luces continuamente para crear efecto discoteca ",
+    "tipo": "l"
+  },
+  {
+    "numero": "12",
+    "nombre": "Oscuro para saludos",
+    "pie": "Cuando acabe la música",
+    "accion": "Oscuro",
+    "duracion": 5,
+    "detalles": "Oscuro ",
+    "tipo": "l"
+  }
+]

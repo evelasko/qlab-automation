@@ -1,0 +1,7 @@
+numero,nombre,pie,accion,duracion,detalles,tipo
+1,Comienzo,cuando termina audio de presentación,Reproducir mutan brain ,0,Los interpretes estras sentados entre el público y de alli se dirijiran al escenario,a
+2,Floreta ,Sat Dec 30 1899 01:07:57 GMT-0014 (Central European Standard Time),Cambiar luz de ambiente a luz roja ,21,Cuando los interpretes llegan al centro del escenario y hacen una piña,l
+3,Trípodes ,Cuando se deshace la floreta ,Cambiar luz roja a luz de ambiente,0,Los interpretes se dirijiran a los trípodes para colocar su móvil,l
+4,Cambio ,Cuando hayan colocado sus telefonos en los tripodes ,hacer fade out de mutant brain,3,,l
+5,Música Segunda P, 3 segundos despues de #4,reproducir Artificial Inteligente ,0,Cada interprete estará delante de un trípode ,a
+6,Final ,cuando vuelven a estar delante de los tripodes ,Oscuro y fade out música,0,"cada uno de vuelve a la posicion inicial, cada interprete delante de un trípode ",l

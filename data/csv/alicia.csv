@@ -1,0 +1,33 @@
+numero,nombre,pie,accion,duracion,detalles,tipo
+1.1,inicio,alicia.mp3 (00:10),cenital centro,3,,l
+1.2,inicio,alicia.mp3 (00:18),luz general morada,2,,l
+2.1,cambio música ,alicia.mp3 (01:10),luz general amarilla ,0,,l
+2.2,cambio música ,alicia.mp3 (01:25),luz general azul,3,,l
+2.3,cambio música ,alicia.mp3 (01:43),luz general amarilla ,0,,l
+2.4,cambio música ,alicia.mp3 (02:21),luz general rosa,0,,l
+2.5,cambio música ,alicia.mp3 (02:54),luz general verde,0,,l
+2.6,cambio música ,alicia.mp3 (03:21),,0,,l
+3,oruga,alicia.mp3 (03:39),luz general azul,3,,l
+,,,cenital central,3,,l
+4.1,fiesta,alicia.mp3 (04:10),estrobos,17,,l
+4.2,fiesta,alicia.mp3 (04:27),luz general azul,0,,l
+4.3,fiesta,alicia.mp3 (04:43),luz general rosa,0,,l
+5,voltereta,yaiza corre hacia mike agarrada por joan y daniel,cenital derecho abajo,0,,l
+6,acrobacia lanzar,todos se juntan en el centro detrás para lanzar a yaiza al aire,cenital centro atrás,0,,l
+7,dúo,alicia.mp3 (05:30),cenital central y encender general morada ,3,,l
+8,entrada cartas,alicia.mp3 (06:12),luz general roja y apagar cenital central,3,,l
+9,subida yaiza,tos alrededor de yaiza y la suben con los brazos arriba,cenital central ,0,,l
+10,bajada yaiza,bajan a yaiza y siguen corriendo rodeándola,apagar cenital central,0,,l
+11,diagonal,alicia.mp3 (07:25),luz general rosa,2,,l
+12,pelea,alicia.mp3 (07:45),luz general verde,0,,l
+13,trío ,alicia.mp3 (08:03),cenital derecha abajo,0,,l
+14,salto yaiza,alicia.mp3(08:13),apagar cenital derecha abajo y encender cenital izquierdo abajo,0,,l
+15,vuelta a la realidad,alicia.mp3 (08:26),apagón,0,,l
+16,hospital,alicia.mp3 (08:54),luz general blanca,3,,l
+17.1,gato,entra joan a interactuar con yaiza,luz general morada,2,,l
+,,,cenital izquierda abajo,2,,l
+17.2,se va gato,se va joan ,luz general blanca,2,,l
+18,entrada padres,entran julia y daniel,luz general azul,2,,l
+19.1,final,alicia.mp3 (12:12),apagar cenital izquierdo abajo,5,,l
+,,,apagar luz general azul,5,,l
+19.2,final,alicia.mp3 (12:17),pausar audio alicia.mp3,0,,p

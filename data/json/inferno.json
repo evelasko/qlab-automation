@@ -1,0 +1,335 @@
+[
+  {
+    "numero": "#",
+    "nombre": "Nombre: ",
+    "pie": "Pie",
+    "accion": "Acción",
+    "duracion": 0,
+    "detalles": "Detalles",
+    "tipo": "TYpe"
+  },
+  {
+    "numero": "1",
+    "nombre": "Cenitales Limbo",
+    "pie": "Inicio",
+    "accion": " Se encienden cenitales.",
+    "duracion": 5,
+    "detalles": "Inicio con escena vacío. Se encienden cenitales en proscenio y central",
+    "tipo": "l"
+  },
+  {
+    "numero": "2",
+    "nombre": "Audio 1 Limbo",
+    "pie": "Laura se coloca bajo el cenital",
+    "accion": "Comienza audio 1",
+    "duracion": 0,
+    "detalles": "Se coloca bajo el cenital de proscenio en la parte derecha.",
+    "tipo": "a"
+  },
+  {
+    "numero": "3",
+    "nombre": "Cenitales Limbo",
+    "pie": "Zurine y Laura se colocan en el centro.",
+    "accion": "Apaga cenitales. ",
+    "duracion": 5,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "4",
+    "nombre": "Luz Limbo",
+    "pie": "Comienza la coreografía",
+    "accion": "Enciende luz tenue. ",
+    "duracion": 2,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "5",
+    "nombre": "Fin audio 1 Limbo",
+    "pie": "Laura y Zurine  retroceden.",
+    "accion": "Fadeout audio 1",
+    "duracion": 5,
+    "detalles": "Las chicas se retiran por la parte derecha de escena, para ello comienzan a caminar de espaldas.",
+    "tipo": "f"
+  },
+  {
+    "numero": "6",
+    "nombre": "Luz azul Juicio",
+    "pie": "Eva entra.",
+    "accion": "Intercambiar luz tenue por luz azul general.",
+    "duracion": 10,
+    "detalles": "De forma progresiva entra color  azul.",
+    "tipo": "l"
+  },
+  {
+    "numero": "7",
+    "nombre": "Audio Juicio",
+    "pie": "Eva entra.",
+    "accion": "Comienza audio 2",
+    "duracion": 10,
+    "detalles": "Eva entra desde patio de butacas, parte izquierda.",
+    "tipo": "a"
+  },
+  {
+    "numero": "8",
+    "nombre": "Luz Juicio",
+    "pie": "Eva llega al centro",
+    "accion": "Progresivamente pasa de luz azul a luz blanca",
+    "duracion": 10,
+    "detalles": "Mantiene una tonalidad azul leve",
+    "tipo": "l"
+  },
+  {
+    "numero": "9",
+    "nombre": "Luz  Juicio",
+    "pie": "Zurine coloca el trono.",
+    "accion": "Apaga luz general",
+    "duracion": 0,
+    "detalles": "Luz lateral dura desde izquierda, la luz apunta al trono. ",
+    "tipo": "l"
+  },
+  {
+    "numero": "10",
+    "nombre": "Luz lateral Juicio",
+    "pie": "Zurine coloca el trono.",
+    "accion": "Enciende Luz lateral. ",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "11",
+    "nombre": "Luz lateral Lujuria",
+    "pie": "Laura entra a escena y Eva se dirige a ella.",
+    "accion": "Apaga lateral ",
+    "duracion": 10,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "12",
+    "nombre": "Luz lujuria",
+    "pie": "Laura entra a escena y Eva se dirige a ella.",
+    "accion": "Enciende luz general",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "13.1",
+    "nombre": "Audio lujuria",
+    "pie": "Inicio dúo Eva y Laura.",
+    "accion": "Finaliza audio 2, comienza audio 3",
+    "duracion": 5,
+    "detalles": "Fundido cruzado entre ambos. ",
+    "tipo": "f"
+  },
+  {
+    "numero": "13.2",
+    "nombre": "Audio lujuria",
+    "pie": "Inicio dúo Eva y Laura.",
+    "accion": "Finaliza audio 2, comienza audio 3",
+    "duracion": 5,
+    "detalles": "Fundido cruzado entre ambos. ",
+    "tipo": "a"
+  },
+  {
+    "numero": "14",
+    "nombre": "Luz violeta Lujuria",
+    "pie": "Eva echa hacia atrás la cabeza de Laura",
+    "accion": "Transición a luz violeta",
+    "duracion": 5,
+    "detalles": "Eva termina de atar las manos de Laura y Zurine, transiciona de luz general a violeta",
+    "tipo": "l"
+  },
+  {
+    "numero": "15",
+    "nombre": "Oscuro Lujuria",
+    "pie": "Laura tira a Zurine al suelo",
+    "accion": "Se atenúan las luces hasta apagar",
+    "duracion": 10,
+    "detalles": "Laura tira al suelo a Zurine por segunda vez y se tira encima de ella.",
+    "tipo": "l"
+  },
+  {
+    "numero": "16",
+    "nombre": "Audio Gula",
+    "pie": "Entra Sergio",
+    "accion": "Entra audio 4",
+    "duracion": 0,
+    "detalles": "En oscuro, entra Sergio.",
+    "tipo": "a"
+  },
+  {
+    "numero": "17",
+    "nombre": "Luz Gula",
+    "pie": "Sergio sacude el mantel",
+    "accion": "Enciende luz tenue",
+    "duracion": 5,
+    "detalles": "Luz sobre Sergio, tenue con tonalidad verde, Termina iluminando todo el espacio. ",
+    "tipo": "l"
+  },
+  {
+    "numero": "18",
+    "nombre": "Luz estrobos Gula",
+    "pie": "Sergio levanta a Zurine",
+    "accion": "Enciende estroboscópicas ",
+    "duracion": 0,
+    "detalles": "Aleja a Zurine del mantel por segunda vez. ",
+    "tipo": "l"
+  },
+  {
+    "numero": "19",
+    "nombre": "Luz fin estrobos  Gula ",
+    "pie": "Zurine se va de escena",
+    "accion": "Finalizan luces estroboscópicas",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "20",
+    "nombre": "Luz verde Gula",
+    "pie": "Zurine se va de escena",
+    "accion": "Enciende luz Tenue verde",
+    "duracion": 0,
+    "detalles": "Luz general con tonalidad verde. ¿Si fuera posible variar intensidad según los golpes de la música?",
+    "tipo": "l"
+  },
+  {
+    "numero": "21",
+    "nombre": "Fin Gula",
+    "pie": "Sergio y Laura abandonan escena",
+    "accion": "Oscuro",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "22",
+    "nombre": "Fin Gula",
+    "pie": "Sergio y Laura abandonan escena",
+    "accion": "Fade out audio 4",
+    "duracion": 5,
+    "detalles": "",
+    "tipo": "f"
+  },
+  {
+    "numero": "23",
+    "nombre": "Luz lateral Avaricia ",
+    "pie": "Entra Ana a escena",
+    "accion": "Enciende Luz lateral. ",
+    "duracion": 5,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "24",
+    "nombre": "Luz lateral Avaricia ",
+    "pie": "Zurine tira del saco",
+    "accion": "Apaga Luz lateral. ",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "25",
+    "nombre": "Luz Avaricia ",
+    "pie": "Zurine tira del saco",
+    "accion": "Enciende luz general",
+    "duracion": 0,
+    "detalles": "Tonalidad amarilla. ",
+    "tipo": "l"
+  },
+  {
+    "numero": "26",
+    "nombre": "Audio Avaricia",
+    "pie": "Zurine tira del saco",
+    "accion": "Entra audio 5",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "a"
+  },
+  {
+    "numero": "27",
+    "nombre": "Audio Avaricia",
+    "pie": "Ana sale de escena",
+    "accion": "Fadeout audio 5",
+    "duracion": 10,
+    "detalles": "",
+    "tipo": "f"
+  },
+  {
+    "numero": "28",
+    "nombre": "Luz Ira",
+    "pie": "Laura entra a escena ",
+    "accion": "Cambia la luz a rojo de forma progresiva",
+    "duracion": 45,
+    "detalles": "De forma paulatina pasa de luz general a rojo intenso.",
+    "tipo": "l"
+  },
+  {
+    "numero": "29",
+    "nombre": "Audio ira",
+    "pie": "Laura entra a escena",
+    "accion": "Fade in audio 6.1 Ira",
+    "duracion": 10,
+    "detalles": "",
+    "tipo": "f"
+  },
+  {
+    "numero": "30",
+    "nombre": "Luz ira",
+    "pie": "Laura cae al suelo y Zurine  sale de escena",
+    "accion": "Apaga luz roja de forma lenta",
+    "duracion": 5,
+    "detalles": "Tras repetir 3 veces la coreografía Laura cae al suelo en proscenio, en la parte derecha y Zurine sale de escena. Pasa a oscuro.",
+    "tipo": "l"
+  },
+  {
+    "numero": "31",
+    "nombre": "Audio Ira",
+    "pie": "Laura cae al suelo y Zurine  sale de escena",
+    "accion": "Fade out audio 6.1",
+    "duracion": 5,
+    "detalles": "",
+    "tipo": "f"
+  },
+  {
+    "numero": "32",
+    "nombre": "1, Cenitales Limbo",
+    "pie": "Laura entra a escena",
+    "accion": "Se encienden cenitales",
+    "duracion": 5,
+    "detalles": "Se  repite iluminación de escena 1",
+    "tipo": "l"
+  },
+  {
+    "numero": "33",
+    "nombre": "2, Audio 1 Limbo",
+    "pie": "Laura entra a escena",
+    "accion": "Comienza audio 1",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "a"
+  },
+  {
+    "numero": "34",
+    "nombre": "Luz final",
+    "pie": "Zurine y Laura establecen contacto visual",
+    "accion": "Oscuro final",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "35",
+    "nombre": "Audio final",
+    "pie": "Oscuro",
+    "accion": "Fade out audio 1",
+    "duracion": 3,
+    "detalles": "",
+    "tipo": "f"
+  }
+]

@@ -1,0 +1,43 @@
+numero,nombre,pie,accion,duracion,detalles,tipo
+1,PREVIO,LOS INTÉRPRETES SE COLOCAN,"OSCURO ""NO TOTAL""",40,,l
+2,COMIENZO,"El ""PERIODISTA"" se coloca ","COMIENZA A BAÑARSE EL ESCENARIO CON ""FADE IN ""- LUZ CÁLIDA""",5,"Se coloca en oscuro y comienza el audio ""INTRODUCCIÓN""",l
+3,"PRIMERA MÚSICA // ""AUTOMATIZADO TODA LA INTR, SON LAS PAUTAS PARA AUTOMATIZARLO"" ","El ""PERIODISTA"" comienza a tirar periódicos","Reproducir audio ""INTRODUCCIÓN""",34,Continúa el FADE IN: Progresivamente se enciende la luz en un ambiente ambar como luz de día,a
+4,INTR. PRIMER CAMBIO,"El ""PERIODISTA"" tira los periódicos en el escenario",BLACK OUT ,0,,l
+5,INTR. SEGUNDO CAMBIO,"El ""PERIODISTA"" ha salido",Se ilumina un CENITAL LATERAL IZQUIERDO (visión desde el público) donde se ve una sábana,3,,l
+6,INTR. TERCER CAMBIO,OSCURIDAD TOTAL,BLACK OUT,2,,l
+7,INTR. CUARTO CAMBIO,"Sonido del segundo latido ""LATIDO""",Se ilumina un CENITAL CENTRAL (visión desde el público) donde se ven dos intérpretes de espaldas,3,,l
+8,INTR.QUINTO CAMBIO,OSCURIDAD TOTAL,BLACK OUT,2,,l
+9,INTR.SEXTO CAMBIO,"Sonido del tercer latido ""LATIDO""",Se ilumina el CENITAL LATERAL IZQUIERDO (visión desde el público) donde se ve una sábana,3,,l
+10,INTR.SEPTIMO CAMBIO,OSCURIDAD TOTAL,BLACK OUT,2,,l
+11,INTR.OCTAVO CAMBIO,"Sonido del cuarto latido ""LATIDO""",Se ilumina un CENITAL CENTRAL (visión desde el público) donde se ven dos intérpretes de espaldas,3,,l
+12,INTR.NOVENO CAMBIO,OSCURIDAD TOTAL,BLACK OUT,3,,l
+13,INTR.DECIMO CAMBIO,"Sale del lateral derecho la ""NADADORA""","""FADE IN"" LUZ FRÍA en la línea primera del escenario",17,Progresivamente se enciende la luz que baña solo la parte delantera del escenario,l
+14,INTR.UNDÉCIMO CAMBIO,"Cuando la ""NADADORA"" vuelva al sitio del que salió",La LUZ FRÍA ahora se convierte en CÁLIDA en la línea primera del escenario,17,,l
+15,1ra ESC. PRIMER CAMBIO,"""MARIO"" DICE: SE ILUMINA CENITAL EN C Y L",Se ilumina el CENITAL CENTRAL (visión desde el público) donde se ven dos intérpretes de espaldas,1,,l
+16,1ra ESC. SEGUNDO CAMBIO,"""MARIO"" DICE: BLACK OUT",Se apaga el CENITAL CENTRAL (visión desde el público) donde se ven dos intérpretes de espaldas,1,,l
+17,1ra ESC. TERCER CAMBIO,"""MARIO"" DICE: LUZ",Se ilumina el CENITAL CENTRAL (visión desde el público) donde se ven dos intérpretes de espaldas,1,,l
+18,1ra ESC. CUARTO CAMBIO,"""MARIO"" DICE: ""El escenario comienza a bañarse por la luz"".",Progresivamente el escenario se llena de luz cálida desde el CENITAL CENTRAL.,30,,l
+19,1ra ESC. QUINTOCAMBIO:         EFECTO DE SONIDO WUU,"""MARIO"" DICE:- se escucha ¨un sonido de WUU"" ","Reproducir audio ""WUU. EFECTO DE SONIDO""",3,,a
+20,1ra ESC. SEXTO CAMBIO,"""MARIO"" DICE: La luz se va centrando en un foco central-",La luz que llenaba el escenario vuelve al CENITAL CENTRAL.,0,,l
+21,1ra ESC. SÉPTIMOCAMBIO:  EFECTO DE SONIDO OOO,"""MARIO"" DICE:-suena un /""oooo""/- ","Reproducir audio ""OOO. EFECTO DE SONIDO""",3,,a
+22,1ra ESC. OCTAVO CAMBIO,Cuando las intérpretes comienzan a GIRAR,Progresivamente el escenario se llena de luz cálida desde el CENITAL CENTRAL.,0,,l
+23,"1ra ESC. NOVENOCAMBIO:  EFECTO DE SONIDO ""APLAUSOS""","""MARIO"" DICE: ""y suenan unos aplausos.""","Reproducir audio ""APLAUSOS. EFECTO DE SONIDO""",6,,a
+24,1ra ESC. DÉCIMO CAMBIO,"""MARIO"" DICE: - Se va apagando la luz del escenario de forma gradual.",La intensidad de la luz del escenario baja,60,,l
+25,"1ra ESC. UNDÉCIMOCAMBIO:MÚSICA ""YA TIENES CON QUIEN CONTAR""","""CRIS"" DICE: ""Se escucha a Lara""","Reproducir audio ""YA TIENES CON QUIEN CONTAR""",17,,a
+26,1ra ESC. DUODÉCIMO CAMBIO,"Conforme se escucha ""loleilolo""","Se va apagando la luz de forma gradual ""FADE OUT"" a un oscuro ""no total""",17,,l
+27,TRANSICIÓN,,"Los intérpretes se vuelven a colocar en el oscuro ""no total""",30,,l
+28,2da ESC. PRIMER CAMBIO,MARIO TOCA LA BATERIA,Se ilumina un CENITAL CENTRAL (visión desde el público) donde se ven dos intérpretes de espaldas,3,,l
+29,2da ESC. SEGUNDO CAMBIO,,BLACK OUT,4,,l
+30,2da ESC. TERCER CAMBIO,MARIO TOCA LA BATERIA,Se ilumina un CENITAL LATERAL IZQUIERDO (visión desde el público) donde se ve a MARIO CON LA BATERIA,3,,l
+31,2da ESC. CUARTO CAMBIO,,BLACK OUT,3,,l
+32,2da ESC. QUINTO CAMBIO,Después de la CUE anterior,"COMIENZA A BAÑARSE EL ESCENARIO CON ""FADE IN ""- LUZ CÁLIDA""",0,,l
+33,"2da ESC. SEXTO CAMBIO: MÚSICA ""FRAN""",Las dos intérpretes quedan en CAMBRÉ DE ESPALDAS,"Reproducir audio ""FRAN""",0,,a
+34,2da ESC. OCTAVO CAMBIO,Las dos intérpretes con la BOCA ABIERTA,PARPADEO DE LUCES,10,,l
+35,"2da ESC. NOVENO CAMBIO: MÚSICA ""PASARÁN MÁS DE MIL AÑOS""","""LA NADADORA"" queda con la BOCA ABIERTA MIRANDO AL PÚBLICO","Reproducir MÚSICA ""PASARÁN MÁS DE MIL AÑOS""",0,,a
+36,2da ESC. DÉCIMO CAMBIO,"Al reproducir MÚSICA ""PASARÁN MÁS DE MIL AÑOS""","Se va apagando la luz de forma gradual ""FADE OUT"" a un oscuro ""no total"" > CUANDO LAS INTÉRPRETES SALGAN",0,,l
+37,TRANSICIÓN,,"Los intérpretes se vuelven a colocar en el oscuro ""no total""",30,,l
+38,3ra ESC. PRIMER CAMBIO,Los intérpretes están colocados,"Reproducir MÚSICA ""wild and untamed thing""",0,,a
+39,3ra ESC. SEGUNDO CAMBIO,"Al reproducir MÚSICA ""wild and untamed thing""",Se ilumina un CENITAL CENTRAL al fondo del escenario,4,,l
+40,3ra ESC. TERCER CAMBIO,Despúes del CENITAL CENTRAL,Se iluminan DOS CENITALES LATERALES ,3,,l
+41,3ra ESC. CUARTO CAMBIO,Después de los TRES CENITALES,"Se ilumina progresivamente el escenario ""FADE IN"" con luz cálida",40,,l
+42,3ra ESC. QUINTO CAMBIO: FINAL,La música se cortará,BLACK OUT ,0,,l

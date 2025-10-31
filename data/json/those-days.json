@@ -1,0 +1,371 @@
+[
+  {
+    "numero": "#",
+    "nombre": "Nombre",
+    "pie": "Pie",
+    "accion": "Acción",
+    "duracion": 0,
+    "detalles": "Detalles",
+    "tipo": "Type"
+  },
+  {
+    "numero": "1",
+    "nombre": "Principio",
+    "pie": "Cuando estén colocados",
+    "accion": "Reproducir el audio de la canción",
+    "duracion": 0,
+    "detalles": "Se colocan en oscuro y empieza la música",
+    "tipo": "a"
+  },
+  {
+    "numero": "2",
+    "nombre": "Luces",
+    "pie": "Junto con la anterior",
+    "accion": "Encender progresivamente la iluminación",
+    "duracion": 2,
+    "detalles": "Comienza la música y se va encendiendo la luz",
+    "tipo": "l"
+  },
+  {
+    "numero": "3",
+    "nombre": "Fuera luces",
+    "pie": "Según la música",
+    "accion": "Apagar progresivamente la iluminación",
+    "duracion": 2,
+    "detalles": "Se va apagando la luz a medida que la música cambia de tono",
+    "tipo": "l"
+  },
+  {
+    "numero": "4",
+    "nombre": "Luces",
+    "pie": "Después de la anteior",
+    "accion": "Encender progresivamente la iluminación",
+    "duracion": 2,
+    "detalles": "Suena la música y se va encendiendo la luz",
+    "tipo": "l"
+  },
+  {
+    "numero": "5",
+    "nombre": "Fuera luces",
+    "pie": "Según la música",
+    "accion": "Apagar progresivamente la iluminación",
+    "duracion": 2,
+    "detalles": "Se va apagando la luz a medida que la música cambia de tono",
+    "tipo": "l"
+  },
+  {
+    "numero": "6",
+    "nombre": "Luces",
+    "pie": "Después de la anterior",
+    "accion": "Encender progresivamente la iluminación",
+    "duracion": 2,
+    "detalles": "Suena la música y se va encendiendo la luz",
+    "tipo": "l"
+  },
+  {
+    "numero": "7",
+    "nombre": "Fuera luces",
+    "pie": "Según la música",
+    "accion": "Apagar progresivamente la iluminación",
+    "duracion": 2,
+    "detalles": "Se va apagando la luz a medida que la música cambia de tono",
+    "tipo": "l"
+  },
+  {
+    "numero": "8",
+    "nombre": "Luces",
+    "pie": "Después de la anterior",
+    "accion": "Encender progresivamente la iluminación",
+    "duracion": 2,
+    "detalles": "Suena la música y se va encendiendo la luz",
+    "tipo": "l"
+  },
+  {
+    "numero": "9",
+    "nombre": "Bajada luces",
+    "pie": "0:00:26, cuando los interpretes caen",
+    "accion": "Bajar la intensidad de las luces",
+    "duracion": 3,
+    "detalles": "Los interpretes se caen y mientras cambian de posición la luz cambia con ellos",
+    "tipo": "l"
+  },
+  {
+    "numero": "10",
+    "nombre": "Niebla brillante",
+    "pie": "0:00:42, cuando los interpretes saltan",
+    "accion": "Iluminar levemente la parte del suelo de la zona de delante",
+    "duracion": 0,
+    "detalles": "Joan empieza a bailar por la parte de delante del escenario y hay una leve luz en el ambiente",
+    "tipo": "l"
+  },
+  {
+    "numero": "11",
+    "nombre": "Cenital",
+    "pie": "Con la anterior",
+    "accion": "Cambiar la iluminación anterior por un cenital central",
+    "duracion": 5,
+    "detalles": "Los interpretes saltan y cambian de posición al centro donde les ilumina un círculo de luz cenital",
+    "tipo": "l"
+  },
+  {
+    "numero": "12",
+    "nombre": "Fuera cenital",
+    "pie": "Sat Dec 30 1899 00:01:10 GMT-0014 (Central European Standard Time)",
+    "accion": "Quitar la luz cenital central",
+    "duracion": 0,
+    "detalles": "La luz cenital se va cuendo todos los interpretes se empiezan a esparcir ",
+    "tipo": "l"
+  },
+  {
+    "numero": "13",
+    "nombre": "Luces parpadeantes",
+    "pie": "Con la anterior",
+    "accion": "Teniendo de base una luz leve que ilumina la zona del suelo, encender y apagar repetidamente esa luz",
+    "duracion": 0,
+    "detalles": "Los bailarines bailan y a veces se les ve y otras no porque las luces van y vienen",
+    "tipo": "l"
+  },
+  {
+    "numero": "14",
+    "nombre": "Luces en el lado derecho",
+    "pie": "Sat Dec 30 1899 00:01:38 GMT-0014 (Central European Standard Time)",
+    "accion": "Iluminar la zona derecha con una luz leve",
+    "duracion": 0,
+    "detalles": "El grupo de chicas baila en el lado derecho y están iluminadas por la luz",
+    "tipo": "l"
+  },
+  {
+    "numero": "15",
+    "nombre": "Luces van al izquierdo",
+    "pie": "Sat Dec 30 1899 00:01:38 GMT-0014 (Central European Standard Time)",
+    "accion": "Llevar la luz de derecha a izquierda",
+    "duracion": 4,
+    "detalles": "Las chicas bailan en la derecha y cuando bailan los chicos en la izquierda la luz los ilumina",
+    "tipo": "l"
+  },
+  {
+    "numero": "16",
+    "nombre": "Luz izquierda fuera",
+    "pie": "Sat Dec 30 1899 00:01:42 GMT-0014 (Central European Standard Time)",
+    "accion": "Quitar progresivamente la luz de la izquierda ",
+    "duracion": 2,
+    "detalles": "Los chicos bailan y la luz de su lado se va apagan",
+    "tipo": "l"
+  },
+  {
+    "numero": "17",
+    "nombre": "Luz derecha",
+    "pie": "Sat Dec 30 1899 00:01:42 GMT-0014 (Central European Standard Time)",
+    "accion": "Hacer aparecer la leve luz de la derecha ",
+    "duracion": 0,
+    "detalles": "Las chicas vuelven a bailar y quedan iluminadas",
+    "tipo": "l"
+  },
+  {
+    "numero": "18",
+    "nombre": "Luces van al izquierdo",
+    "pie": "Sat Dec 30 1899 00:01:42 GMT-0014 (Central European Standard Time)",
+    "accion": "Llevar la luz de derecha a izquierda",
+    "duracion": 4,
+    "detalles": "Cuando se mueven los chicos en la izquierda la luz los ilumina",
+    "tipo": "l"
+  },
+  {
+    "numero": "19",
+    "nombre": "Luces arriba",
+    "pie": "Sat Dec 30 1899 00:01:46 GMT-0014 (Central European Standard Time)",
+    "accion": "Iluminar toda la zona superior del escenario",
+    "duracion": 0,
+    "detalles": "Bailan todos a la vez y la luz los ilumina a todos desde la parte del público, quedando el fondo del escenario más oscuro",
+    "tipo": "l"
+  },
+  {
+    "numero": "20",
+    "nombre": "Apagón ",
+    "pie": "0:02:06, cuando se cae al suelo el grupo de la derecha delante",
+    "accion": "Apagar de golpe to tipo de luz que haya estado encendida en ese momento",
+    "duracion": 0,
+    "detalles": "Dante hace su solo y cuando el cantante dice \"cursed too\" todos se caen al suelo",
+    "tipo": "l"
+  },
+  {
+    "numero": "21",
+    "nombre": "Encender luces detrás",
+    "pie": "Con la anterior",
+    "accion": "Encender una luz que ilumine la parte de atrás de la escena",
+    "duracion": 0,
+    "detalles": "Se iluminando a Julia y Joan que bailan detrás",
+    "tipo": "l"
+  },
+  {
+    "numero": "22",
+    "nombre": "Apagón ",
+    "pie": "Sat Dec 30 1899 00:02:34 GMT-0014 (Central European Standard Time)",
+    "accion": "Apagar todas las luces de golpe",
+    "duracion": 0,
+    "detalles": "En el minuto 2,34 de la canción todas las luces se apagan",
+    "tipo": "l"
+  },
+  {
+    "numero": "23",
+    "nombre": "Ambiente de tormenta",
+    "pie": "Con la anterior",
+    "accion": "Encender y apagar aleatoriamente las luces ",
+    "duracion": 11,
+    "detalles": "A partir del minuto 2,34 hay encendido y apagado de luces aleatorio hasta que las bailarinas se colocan en su posición,  dando pequeños vistazos de lo que pasa en el escenario pero con más tiempos de oscuridad que de luz ",
+    "tipo": "l"
+  },
+  {
+    "numero": "24",
+    "nombre": "Encendido",
+    "pie": "Sat Dec 30 1899 00:02:43 GMT-0014 (Central European Standard Time)",
+    "accion": "Encender progresivamente el contraluz",
+    "duracion": 2,
+    "detalles": "El contraluz se va encendiendo y se ven a las chicas en su posición",
+    "tipo": "l"
+  },
+  {
+    "numero": "25",
+    "nombre": "Ambiente de rayos",
+    "pie": "Sat Dec 30 1899 00:03:33 GMT-0014 (Central European Standard Time)",
+    "accion": "Variar de intensidad la iluminación",
+    "duracion": 7,
+    "detalles": "Durante el ambiente de rayos la iluminación subirá y bajará de intensidad constantemente, jugando con la luminosidad de la escena y dándole un ambiente de inestabilidad",
+    "tipo": "l"
+  },
+  {
+    "numero": "26",
+    "nombre": "Apagar contraluz",
+    "pie": "Con la anterior",
+    "accion": "Apagar contraluz",
+    "duracion": 0,
+    "detalles": "El contraluz desaparece",
+    "tipo": "l"
+  },
+  {
+    "numero": "27",
+    "nombre": "Encender iluminación normal",
+    "pie": "Sat Dec 30 1899 00:03:40 GMT-0014 (Central European Standard Time)",
+    "accion": "Encender la iluminación general del escenario",
+    "duracion": 0,
+    "detalles": "Se enciende la iluminación normal y todo está lleno de luz, como si de repende hubiera salido el sol después de toda la tormenta",
+    "tipo": "l"
+  },
+  {
+    "numero": "28",
+    "nombre": "Apagar ambiente de rayos",
+    "pie": "Con la anterior",
+    "accion": "Apagar el ambiente de rayos",
+    "duracion": 0,
+    "detalles": "Al mismo tiempo que se enciende la iluminación normal se apaga el ambiente de rayos",
+    "tipo": "l"
+  },
+  {
+    "numero": "29",
+    "nombre": "Apagar iluminación normal",
+    "pie": "Sat Dec 30 1899 00:04:07 GMT-0014 (Central European Standard Time)",
+    "accion": "Apagar la iluminación que estaba",
+    "duracion": 0,
+    "detalles": "Se apaga la iluminación normal cuando se encienden las luces estroboscópicas",
+    "tipo": "l"
+  },
+  {
+    "numero": "30",
+    "nombre": "Luces estroboscópicas",
+    "pie": "Sat Dec 30 1899 00:04:07 GMT-0014 (Central European Standard Time)",
+    "accion": "Apagar y encender repetidamente las luces ",
+    "duracion": 13,
+    "detalles": "Las luces estroboscópicas duran 13 segundos y se ponen cuando se apaga la iluminación normal, dan un ambiente de locura y confusión en donde no se ve con claridad lo que pasa en el escenario",
+    "tipo": "l"
+  },
+  {
+    "numero": "31",
+    "nombre": "Apagón ",
+    "pie": "Sat Dec 30 1899 00:04:20 GMT-0014 (Central European Standard Time)",
+    "accion": "Apagar todas las luces de golpe",
+    "duracion": 0,
+    "detalles": "Se queda todo a oscuras",
+    "tipo": "l"
+  },
+  {
+    "numero": "32",
+    "nombre": "Luces",
+    "pie": "Sat Dec 30 1899 00:04:22 GMT-0014 (Central European Standard Time)",
+    "accion": "Encender progresivamente la iluminación",
+    "duracion": 2,
+    "detalles": "Suena la música y se va encendiendo la luz",
+    "tipo": "l"
+  },
+  {
+    "numero": "33",
+    "nombre": "Fuera luces",
+    "pie": "Según la música",
+    "accion": "Apagar progresivamente la iluminación",
+    "duracion": 2,
+    "detalles": "Se va apagando la luz a medida que la música cambia de tono",
+    "tipo": "l"
+  },
+  {
+    "numero": "34",
+    "nombre": "Luces",
+    "pie": "Después de la anteior",
+    "accion": "Encender progresivamente la iluminación",
+    "duracion": 2,
+    "detalles": "Suena la música y se va encendiendo la luz",
+    "tipo": "l"
+  },
+  {
+    "numero": "35",
+    "nombre": "Fuera luces",
+    "pie": "Según la música",
+    "accion": "Apagar progresivamente la iluminación",
+    "duracion": 2,
+    "detalles": "Se va apagando la luz a medida que la música cambia de tono",
+    "tipo": "l"
+  },
+  {
+    "numero": "36",
+    "nombre": "Luces",
+    "pie": "Después de la anteior",
+    "accion": "Encender progresivamente la iluminación",
+    "duracion": 2,
+    "detalles": "Suena la música y se va encendiendo la luz",
+    "tipo": "l"
+  },
+  {
+    "numero": "37",
+    "nombre": "Fuera luces",
+    "pie": "Según la música",
+    "accion": "Apagar progresivamente la iluminación",
+    "duracion": 2,
+    "detalles": "Se va apagando la luz a medida que la música cambia de tono",
+    "tipo": "l"
+  },
+  {
+    "numero": "38",
+    "nombre": "Luces",
+    "pie": "Después de la anteior",
+    "accion": "Encender progresivamente la iluminación",
+    "duracion": 2,
+    "detalles": "Suena la música y se va encendiendo la luz",
+    "tipo": "l"
+  },
+  {
+    "numero": "39",
+    "nombre": "Fuera luces",
+    "pie": "Según la música",
+    "accion": "Apagar progresivamente la iluminación",
+    "duracion": 2,
+    "detalles": "Se va apagando la luz a medida que la música cambia de tono",
+    "tipo": "l"
+  },
+  {
+    "numero": "40",
+    "nombre": "Iluminación normal",
+    "pie": "Cuando acabe la pista de audio y la gente aplauda",
+    "accion": "Encender la iluminación general del escenario progresivamente",
+    "duracion": 3,
+    "detalles": "Se encienden las luces cuando se acaba la canción",
+    "tipo": "l"
+  }
+]

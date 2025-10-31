@@ -1,0 +1,65 @@
+[
+  {
+    "numero": "#",
+    "nombre": "Nombre",
+    "pie": "Pie",
+    "accion": "Acción",
+    "duracion": 0,
+    "detalles": "Detalles",
+    "tipo": "Type"
+  },
+  {
+    "numero": "1",
+    "nombre": "Comienzo",
+    "pie": "Bailarina situada en el escenario",
+    "accion": "Reproducción de audio \"ConLasGanas.mp3\"",
+    "duracion": 0,
+    "detalles": "Bailarina entra en oscuro y se sitúa en el centro del escenario detrás, cuando esté situada dar play a la musica.",
+    "tipo": "a"
+  },
+  {
+    "numero": "2",
+    "nombre": "Luz cenital",
+    "pie": "00:15 de la canción",
+    "accion": "Encender cenital central ",
+    "duracion": 20,
+    "detalles": "15 segundos despues del inicio de la cancion encender el cenital central de manera progresiva (20s) hasta el minutos 0:35 de cancion",
+    "tipo": "l"
+  },
+  {
+    "numero": "3",
+    "nombre": "Luz general",
+    "pie": "01:35 de la cancion",
+    "accion": "Encender luz general (quiero que sea una luz general super suave, que se vea muy tenuemente el espacio) y apagar foco cenital central.",
+    "duracion": 5,
+    "detalles": "En el minuto 1:35 se encenderá la luz general (muy tenue) y se apagará la luz cenital central, esta acción se desarrollará en 5 segundos (1:35 al 1:40 de la canción)",
+    "tipo": "l"
+  },
+  {
+    "numero": "4",
+    "nombre": "Luz cenital derecha",
+    "pie": "3:55 de la canción ",
+    "accion": "Encender luz cenital derecha ",
+    "duracion": 3,
+    "detalles": "En el minuto 3:55 se encenderá la luz cenital derecha (no se si se apagara la general, tengo que verlo) ",
+    "tipo": "l"
+  },
+  {
+    "numero": "5",
+    "nombre": "Apagar luz cenital derecha",
+    "pie": "4:17 de la canción",
+    "accion": "Apagar luz cenital derecha",
+    "duracion": 0,
+    "detalles": "Apagar en el 4:17 la luz cenital derecha (y en el caso de haber apagado antes la general encenderla en este momento)",
+    "tipo": "l"
+  },
+  {
+    "numero": "6",
+    "nombre": "Black out",
+    "pie": "4:37 de la canción ",
+    "accion": "Apagar todas las luces luces (black out final)",
+    "duracion": 10,
+    "detalles": "Black out de una duración aproximada de unos 10 segundos.",
+    "tipo": "l"
+  }
+]

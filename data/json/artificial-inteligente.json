@@ -1,0 +1,65 @@
+[
+  {
+    "numero": "#",
+    "nombre": "Nombre",
+    "pie": "Pie",
+    "accion": "Acción",
+    "duracion": 0,
+    "detalles": "Detalles",
+    "tipo": "Type"
+  },
+  {
+    "numero": "1",
+    "nombre": "Comienzo",
+    "pie": "cuando termina audio de presentación",
+    "accion": "Reproducir mutan brain ",
+    "duracion": 0,
+    "detalles": "Los interpretes estras sentados entre el público y de alli se dirijiran al escenario",
+    "tipo": "a"
+  },
+  {
+    "numero": "2",
+    "nombre": "Floreta ",
+    "pie": "Sat Dec 30 1899 01:07:57 GMT-0014 (Central European Standard Time)",
+    "accion": "Cambiar luz de ambiente a luz roja ",
+    "duracion": 21,
+    "detalles": "Cuando los interpretes llegan al centro del escenario y hacen una piña",
+    "tipo": "l"
+  },
+  {
+    "numero": "3",
+    "nombre": "Trípodes ",
+    "pie": "Cuando se deshace la floreta ",
+    "accion": "Cambiar luz roja a luz de ambiente",
+    "duracion": 0,
+    "detalles": "Los interpretes se dirijiran a los trípodes para colocar su móvil",
+    "tipo": "l"
+  },
+  {
+    "numero": "4",
+    "nombre": "Cambio ",
+    "pie": "Cuando hayan colocado sus telefonos en los tripodes ",
+    "accion": "hacer fade out de mutant brain",
+    "duracion": 3,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "5",
+    "nombre": "Música Segunda P",
+    "pie": " 3 segundos despues de #4",
+    "accion": "reproducir Artificial Inteligente ",
+    "duracion": 0,
+    "detalles": "Cada interprete estará delante de un trípode ",
+    "tipo": "a"
+  },
+  {
+    "numero": "6",
+    "nombre": "Final ",
+    "pie": "cuando vuelven a estar delante de los tripodes ",
+    "accion": "Oscuro y fade out música",
+    "duracion": 0,
+    "detalles": "cada uno de vuelve a la posicion inicial, cada interprete delante de un trípode ",
+    "tipo": "l"
+  }
+]

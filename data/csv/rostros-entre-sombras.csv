@@ -1,0 +1,8 @@
+numero,nombre,pie,accion,duracion,detalles,tipo
+1,comienzo,cuando este colocado el cuadro,luz desde arriba para el cuadro,240,se coloca el cuadro,l
+2,foco al cuadro,salen las trabajadoras,se enciende luz de cuadro y frontal ,60,el cuadro se enciende de golpe y las trabajadores progresivamente,l
+3,"intermedio, luz ambiente",salen del cuadro,se enciende otro foco para las del cuadro,60,igual,l
+4,luz principal,se adelantan las del cuadro,se enciende una luz frontal,20,cuandomlas del cuadro pasan a primera fila,l
+5,luz ambiente,cuando vuelven las del cuadro para atras,se enciende la luz de ambiente,60,se atrasan las del cuadro,l
+6,Final,todas en el cuadro,se van a apagar todas las luces menos la del cuadro,5,cuando desaparezcan las trabajadoras,l
+7,gran final,solo estan las del cuadro,se queda la luz del cuadro,5,estan solas las del cuadro,l

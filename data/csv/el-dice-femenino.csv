@@ -1,0 +1,28 @@
+numero,nombre,pie,accion,duracion,detalles,tipo
+,COMIENZO,Cuando Lara y Cristina se hayan colocado en las sillas,Se enciende un foco cenital central (luz ambiente),5,Este foco iluminará una maleta y un bolso. Se ubica en primera línea del escenario.,l
+,LUCES 1,Después de la anterior,Se encienden a la vez dos focos cenitales a lado izquierdo (luz cálida) y a lado derecho (luz fría),3,"Cada foco iluminará una silla. Se ubican a la mitad del escenario, uno a cada lado.",l
+,MÚSICA,"Justo cuando Lara y Cristina ""tocan"" las pantallas de los móviles grandes",Se reproduce el audio Éldicefemenino.mp3,0,,a
+,FIN CRISTINA 1,Sat Dec 30 1899 07:48:05 GMT-0014 (Central European Standard Time),Se apaga el foco cenital derecho,0,,l
+,FIN LARA 1,Sat Dec 30 1899 07:48:16 GMT-0014 (Central European Standard Time),Se apaga el foco cenital izquierdo,0,,l
+,LUCES CRISTINA 2,Sat Dec 30 1899 07:48:17 GMT-0014 (Central European Standard Time),Se enciende el foco cenital derecho con luz cálida,0,,l
+,LUCES LARA 2,Sat Dec 30 1899 07:48:50 GMT-0014 (Central European Standard Time),Se enciende el foco cenital izquierdo con luz cálida,0,,l
+,FIN LARA 2,Sat Dec 30 1899 07:51:03 GMT-0014 (Central European Standard Time),Se apaga el foco cenital izquierdo,0,,l
+,LUCES CRISTINA 3,Sat Dec 30 1899 07:51:03 GMT-0014 (Central European Standard Time),Cambia la tonalidad del foco cenital derecho a luz fría,0,,l
+,LUCES LARA 3,Sat Dec 30 1899 07:51:34 GMT-0014 (Central European Standard Time),Se enciende el foco cenital izquierdo con luz fría,0,,l
+,FIN CRISTINA 3,Sat Dec 30 1899 07:52:49 GMT-0014 (Central European Standard Time),Se apaga el foco cenital derecho,0,,l
+,FIN LARA 3,Sat Dec 30 1899 07:52:53 GMT-0014 (Central European Standard Time),Se apaga el foco cenital izquierdo,0,,l
+,FIN MALETA 3,Sat Dec 30 1899 07:53:00 GMT-0014 (Central European Standard Time),Se apaga el foco cenital central de delante,5,El foco que iluminaba la maleta y el bolso,l
+,LUCES 4,Sat Dec 30 1899 07:53:05 GMT-0014 (Central European Standard Time),Se enciende un foco cenital central a la mitad del escenario (luz ambiente),4,El foco iluminará un móvil grande amarillo ubicado justo en el centro del escenario,l
+,LUCES CRISTINA + LARA 4,Sat Dec 30 1899 07:53:09 GMT-0014 (Central European Standard Time),Se encienden los focos cenitales izquierdo y derecho (luz ambiente),0,"Estos focos iluminarán a Lara y a Cristina, que estarán a cada lado del móvil",l
+,PARPADEO 1,Sat Dec 30 1899 07:53:22 GMT-0014 (Central European Standard Time),La luz del foco cenital izquierdo parpadea lentamente ,5,El foco que ilumina a Lara,l
+,FIN PARPADEO 1,Sat Dec 30 1899 07:53:27 GMT-0014 (Central European Standard Time),La luz del foco cenital izquierdo vuelve a iluminar normal,0,,l
+,PARPADEO 2,Sat Dec 30 1899 07:54:23 GMT-0014 (Central European Standard Time),La luz del foco cenital derecho parpadea lentamente,5,El foco que ilumina a Cristina,l
+,FIN PARPADEO 2,Sat Dec 30 1899 07:54:27 GMT-0014 (Central European Standard Time),La luz del foco cenital derecho vuelve a iluminar normal,0,,l
+,PARPADEO 3,Sat Dec 30 1899 07:55:14 GMT-0014 (Central European Standard Time),La luz del foco cenital central parpadea lentamente,7,El foco que ilumina el móvil amarillo,l
+,FIN PARPADEO 3,Sat Dec 30 1899 07:55:21 GMT-0014 (Central European Standard Time),La luz del foco cenital central vuelve a iluminar normal,0,,l
+,CAMPANAS,Cuando comienzan a escucharse las campanadas,Las luces de los focos izquierdo y derecho se encienden y se apagan con cada campanada,0,"Por cada campanada, un foco se mantiene encendido y el otro se apaga. Con la siguiente campanada ocurre al revés, con la siguiente al contrario, y así hasta que finalizan las campanadas",l
+,FIN LUCES 4,Sat Dec 30 1899 07:55:40 GMT-0014 (Central European Standard Time),Se apagan todos los focos,2,,l
+,LUCES 5,Sat Dec 30 1899 07:55:49 GMT-0014 (Central European Standard Time),Luz ambiente por todo el espacio,0,,l
+,INICIO CALIDEZ,Sat Dec 30 1899 07:56:31 GMT-0014 (Central European Standard Time),La luz comienza a tornarse cada vez más cálida,20,,l
+,CALIDEZ,Sat Dec 30 1899 07:59:51 GMT-0014 (Central European Standard Time),La luz alcanza la máxima saturación,0,,l
+,FIN LUCES 5 + FINAL,Sat Dec 30 1899 08:00:01 GMT-0014 (Central European Standard Time),La luz se va apagando lentamente hasta llegar al oscuro,10,,l

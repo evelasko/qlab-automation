@@ -1,0 +1,110 @@
+[
+  {
+    "numero": "#",
+    "nombre": "Nombre",
+    "pie": "Pie",
+    "accion": "Acción",
+    "duracion": 0,
+    "detalles": "Detalles",
+    "tipo": "type"
+  },
+  {
+    "numero": "1",
+    "nombre": "Comienzo",
+    "pie": "Cuando estén colocados",
+    "accion": "Reproducir audio",
+    "duracion": 0,
+    "detalles": "Se colocan en oscuro y comienza la musica",
+    "tipo": "a"
+  },
+  {
+    "numero": "2",
+    "nombre": "Foco circular arriba",
+    "pie": "Junto con la anterior",
+    "accion": "Enciende foco principal arriba",
+    "duracion": 34,
+    "detalles": "hasta que se colocan en filas",
+    "tipo": "l"
+  },
+  {
+    "numero": "3",
+    "nombre": "Foco ambiental",
+    "pie": "Cuando estén en filas",
+    "accion": "Enciende foco ambiental",
+    "duracion": 22,
+    "detalles": "Cuando estén de frente en 3 filas",
+    "tipo": "l"
+  },
+  {
+    "numero": "4",
+    "nombre": "Foco principal, central",
+    "pie": "Cuando este solo 1",
+    "accion": "Se enciende el foco del medio ",
+    "duracion": 25,
+    "detalles": "solo 1 persona",
+    "tipo": "l"
+  },
+  {
+    "numero": "5",
+    "nombre": "foco lateral clara",
+    "pie": "cuando se junten la pareja",
+    "accion": "se enciende un foco lateral, en diagonal, que sea de luz clara",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "6",
+    "nombre": "foco principal",
+    "pie": "Que sea un foco general",
+    "accion": "Foco general de luz fuerte, con la 3 cancion",
+    "duracion": 0,
+    "detalles": "en grupo",
+    "tipo": "l"
+  },
+  {
+    "numero": "7",
+    "nombre": "foco flash",
+    "pie": "cuando esten en linea",
+    "accion": "",
+    "duracion": 12,
+    "detalles": "en fila",
+    "tipo": "l"
+  },
+  {
+    "numero": "8",
+    "nombre": "foco frontal",
+    "pie": "caundo esten en grupo",
+    "accion": "foco frontal clara",
+    "duracion": 38,
+    "detalles": "en grupo",
+    "tipo": "l"
+  },
+  {
+    "numero": "9",
+    "nombre": " foco general",
+    "pie": "cuando se separen",
+    "accion": "foco general fuerte",
+    "duracion": 20,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "10",
+    "nombre": "foco general claro",
+    "pie": "cuando empiece la 4 cancion",
+    "accion": "Foco general claro",
+    "duracion": 245,
+    "detalles": "toda la cancion",
+    "tipo": "l"
+  },
+  {
+    "numero": "11",
+    "nombre": "foco arriba circular",
+    "pie": "caundo se abracen",
+    "accion": "foco arriba circular",
+    "duracion": 8,
+    "detalles": "",
+    "tipo": "l"
+  }
+]

@@ -1,0 +1,380 @@
+[
+  {
+    "numero": "#",
+    "nombre": "Nombre",
+    "pie": "Pie",
+    "accion": "Acción",
+    "duracion": 0,
+    "detalles": "Detalles",
+    "tipo": ""
+  },
+  {
+    "numero": "1",
+    "nombre": "Comienzo",
+    "pie": "Cuando estén colocadas",
+    "accion": "Reproducir audio AUD-202410...002_1.mp3",
+    "duracion": 0,
+    "detalles": "Se colocan en oscuro debajo de la tela y comienza a sonar la música del archivo.",
+    "tipo": "a"
+  },
+  {
+    "numero": "2",
+    "nombre": "Movimiento de tela",
+    "pie": "Al comenzar el audio",
+    "accion": "Luz convencional ascendiendo",
+    "duracion": 20,
+    "detalles": "Comienzan a moverse dentro de la tela",
+    "tipo": "l"
+  },
+  {
+    "numero": "3",
+    "nombre": "Secuencia de manos y tela ",
+    "pie": "00:30.700",
+    "accion": "Luz azul general y se apaga la luz convencional",
+    "duracion": 0,
+    "detalles": "La luz azul se enciende de golpe cuando sacan las manos, y la luz convencional se apaga a la vez.",
+    "tipo": "l"
+  },
+  {
+    "numero": "4",
+    "nombre": "Transición",
+    "pie": "01:22.862",
+    "accion": "Contra luz azul (si es necesario convencional)",
+    "duracion": 0,
+    "detalles": "Contra luz para el cambio de posiciones ",
+    "tipo": "l"
+  },
+  {
+    "numero": "5",
+    "nombre": "1º grupo",
+    "pie": "01:32.624",
+    "accion": "Luz general zul oscuro ",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "6",
+    "nombre": "Unión todas",
+    "pie": "01:48.400",
+    "accion": "Aclarar las luces azules",
+    "duracion": 4,
+    "detalles": "Cuando se unen todas se empieza aclarar las luces",
+    "tipo": "l"
+  },
+  {
+    "numero": "7",
+    "nombre": "Pasillo",
+    "pie": "",
+    "accion": "Luces se quedan igual",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "8",
+    "nombre": "2º grupo ",
+    "pie": "02:18.717",
+    "accion": "Luz cambiando a lila intenso",
+    "duracion": 10,
+    "detalles": "Cuando se van un grupo hacia atras y el otro baila las luces van cambiando de color",
+    "tipo": "l"
+  },
+  {
+    "numero": "9",
+    "nombre": "Transición de tela vertical",
+    "pie": "02:30.130",
+    "accion": "Luz lila oscuro en contra luz",
+    "duracion": 0,
+    "detalles": "Cuando pasan la tela hacia delante el grupo de atras y el otro grupo que bailaba van hacia atras",
+    "tipo": "l"
+  },
+  {
+    "numero": "10",
+    "nombre": "Tela vertical",
+    "pie": "02:32.900",
+    "accion": "Luz general lila oscuro",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "11",
+    "nombre": "Final tela",
+    "pie": "02:49.000",
+    "accion": "Apagón",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "12",
+    "nombre": "Final tela",
+    "pie": "02:51.000",
+    "accion": "Encender luz general lila oscuro",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "13",
+    "nombre": "Final tela",
+    "pie": "02:53.100",
+    "accion": "Se va desvaneciendo la luz, fade out",
+    "duracion": 2,
+    "detalles": "Se apaga la luz rápido, y salen de escena las de la tela ",
+    "tipo": "l"
+  },
+  {
+    "numero": "14",
+    "nombre": "Cambio de tela a máscara",
+    "pie": "02:55.120",
+    "accion": "Oscuro ",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "15",
+    "nombre": "Comienzo de máscaras ",
+    "pie": "02:58.900",
+    "accion": "Luz general roja, fade in",
+    "duracion": 5,
+    "detalles": "Grupo 2 de chicas están en el centro, colocadas mientras que se va encendiendo la luz ",
+    "tipo": "l"
+  },
+  {
+    "numero": "16",
+    "nombre": "Comienzo de máscaras ",
+    "pie": "03:06.125",
+    "accion": "Luz cenital convencional centro, sigue luz general roja ",
+    "duracion": 4,
+    "detalles": "Luz general roja se mantiene y se va encendiendo el cenital",
+    "tipo": "l"
+  },
+  {
+    "numero": "17",
+    "nombre": "Comienzo de máscaras ",
+    "pie": "03:22.580",
+    "accion": "Se apaga luz cenital convencional centro, sigue luz general roja",
+    "duracion": 0,
+    "detalles": "De golpe se va la luz cenital ",
+    "tipo": "l"
+  },
+  {
+    "numero": "18",
+    "nombre": "Acrobacia y cambios",
+    "pie": "03:27.050",
+    "accion": "Se enciende luz general convencional ",
+    "duracion": 3,
+    "detalles": "Se mantiene la luz general roja ",
+    "tipo": "l"
+  },
+  {
+    "numero": "19",
+    "nombre": "Acrobacias y cambios",
+    "pie": "03:35.000",
+    "accion": "Se apaga luz general convencional ",
+    "duracion": 4,
+    "detalles": "Se mantiene la luz general roja",
+    "tipo": "l"
+  },
+  {
+    "numero": "20",
+    "nombre": "Tríos ",
+    "pie": "03:38.768",
+    "accion": "Luz general roja más intensa ",
+    "duracion": 0,
+    "detalles": "Sigue la misma luz pero cambia la intensidad, como a un rojo más oscuro ",
+    "tipo": "l"
+  },
+  {
+    "numero": "21",
+    "nombre": "Corro",
+    "pie": "03:52.848",
+    "accion": "Contraluz roja",
+    "duracion": 0,
+    "detalles": "Cambia a contraluz para el corro",
+    "tipo": "l"
+  },
+  {
+    "numero": "22",
+    "nombre": "Corro",
+    "pie": "03:55.006",
+    "accion": "Strobos",
+    "duracion": 0,
+    "detalles": "Strobos que acompañan al contraluz ",
+    "tipo": "l"
+  },
+  {
+    "numero": "23",
+    "nombre": "Corro",
+    "pie": "03:57.365",
+    "accion": "Paran los strobos",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "24",
+    "nombre": "Corro",
+    "pie": "03:58.980",
+    "accion": "Strobos",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "25",
+    "nombre": "Corro",
+    "pie": "04:01.125",
+    "accion": "Paran strobos",
+    "duracion": 0,
+    "detalles": "Sigue contraluz roja ",
+    "tipo": "l"
+  },
+  {
+    "numero": "26",
+    "nombre": "Duos",
+    "pie": "04:10.088",
+    "accion": "Luz general roja oscura ",
+    "duracion": 0,
+    "detalles": "Misma luz general roja intensa de antes ",
+    "tipo": "l"
+  },
+  {
+    "numero": "27",
+    "nombre": "Final máscaras ",
+    "pie": "04:23.140",
+    "accion": "Fade out de luz general roja ",
+    "duracion": 2,
+    "detalles": "Se va apagando, se acaba la música ",
+    "tipo": "l"
+  },
+  {
+    "numero": "28",
+    "nombre": "Comienzo solo",
+    "pie": "Esperar 1 segundo ",
+    "accion": "Fade in de luz cenital convencional centro",
+    "duracion": 8,
+    "detalles": "Sin música. Cuando se ha apagado las luces del todo y la música ha acabado, de seguido casi vuelve a encenderse",
+    "tipo": "l"
+  },
+  {
+    "numero": "29",
+    "nombre": "Solo Alina",
+    "pie": "Cuando alina sube mano mano arriba y está de espaldas ",
+    "accion": "Fade in contraluz convencional, se apaga luz cenital convencional centro",
+    "duracion": 3,
+    "detalles": "Justo antes de caer al suelo",
+    "tipo": "l"
+  },
+  {
+    "numero": "30",
+    "nombre": "Solo Alina ",
+    "pie": "Cuando se levanta ",
+    "accion": "Fade out del contraluz, se enciende luz convencional general",
+    "duracion": 4,
+    "detalles": "Cuando se levanta, cambió de luces",
+    "tipo": "l"
+  },
+  {
+    "numero": "31",
+    "nombre": "Comienzo del final",
+    "pie": "Cuando agarra la máscara ",
+    "accion": "luz convencional general muy poca intensidad",
+    "duracion": 3,
+    "detalles": "Como un fade out pero sin llegar a pagarse",
+    "tipo": "l"
+  },
+  {
+    "numero": "32",
+    "nombre": "Comienzo del final",
+    "pie": "Cuando agarra la máscara ",
+    "accion": "Reproducir audio Experience (Piano & violin Versión)",
+    "duracion": 0,
+    "detalles": "A la misma vez que la luz ",
+    "tipo": "a"
+  },
+  {
+    "numero": "33",
+    "nombre": "Primera parte",
+    "pie": "00:32.918",
+    "accion": "Vuelve la luz general convencional a encenderse del todo",
+    "duracion": 25,
+    "detalles": "Vuelve pero lentamente ",
+    "tipo": "l"
+  },
+  {
+    "numero": "34",
+    "nombre": "Segunda parte",
+    "pie": "01:14.479",
+    "accion": "Luz convencional general sigue, fade out de luz general roja poca intensidad",
+    "duracion": 10,
+    "detalles": "Va apareciendo un poco de luz roja ",
+    "tipo": "l"
+  },
+  {
+    "numero": "35",
+    "nombre": "Segunda parte ",
+    "pie": "01:24.987",
+    "accion": "Fade out luz convencional general, luz general roja sigue",
+    "duracion": 8,
+    "detalles": "Luz general convencional desaparece, luz general roja sigue y ya con un tono de rojo normal",
+    "tipo": "l"
+  },
+  {
+    "numero": "36",
+    "nombre": "Tercera parte ",
+    "pie": "01:34.158",
+    "accion": "Solo luz general roja intensa",
+    "duracion": 2,
+    "detalles": "Un rojo bastante intenso, oscuro",
+    "tipo": "l"
+  },
+  {
+    "numero": "37",
+    "nombre": "Cuarta parte",
+    "pie": "02:31.984",
+    "accion": "Va bajando la intensidad de la luz general roja",
+    "duracion": 7,
+    "detalles": "Se queda con poca intensidad",
+    "tipo": "l"
+  },
+  {
+    "numero": "38",
+    "nombre": "Canon",
+    "pie": "02:41.752",
+    "accion": "Fade in luz convencional general poca intensidad ",
+    "duracion": 7,
+    "detalles": "Va apareciendo poco a poco",
+    "tipo": "l"
+  },
+  {
+    "numero": "39",
+    "nombre": "Canon",
+    "pie": "02:47.838",
+    "accion": "Fade out luz general roja ",
+    "duracion": 2,
+    "detalles": "Desaparece la luz roja",
+    "tipo": "l"
+  },
+  {
+    "numero": "40",
+    "nombre": "Posición final ",
+    "pie": "03:01.317",
+    "accion": "Fade in cenital centro, fade out luz general convencional ",
+    "duracion": 5,
+    "detalles": "Se cambia la luz general por el cenital centro ",
+    "tipo": "l"
+  },
+  {
+    "numero": "41",
+    "nombre": "Final",
+    "pie": "03:09.584",
+    "accion": "Fade out cenital centro ",
+    "duracion": 5,
+    "detalles": "Se apaga la luz a la vez que la música termina ",
+    "tipo": "l"
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "numero": "#",
+    "nombre": "Nombre",
+    "pie": "Pie",
+    "accion": "Acción",
+    "duracion": 0,
+    "detalles": "Detalles",
+    "tipo": "type"
+  },
+  {
+    "numero": "1",
+    "nombre": "Intro",
+    "pie": "Nada ni nadie en escena",
+    "accion": "Encender progresivamente luz tenua cálida, con mayor intensidad en el centro del escenario",
+    "duracion": 5,
+    "detalles": "El objetivo es iluminar la escena para empezar a colocar elementos",
+    "tipo": "l"
+  },
+  {
+    "numero": "2",
+    "nombre": "Colocación",
+    "pie": "Nada ni nadie en escena",
+    "accion": "Reproducir COLOCACIÓN.mp3",
+    "duracion": 1,
+    "detalles": "Los intérpretes entrarán a colocar los elementos en escena (mesa, dos sillas, otros pequeños elementos...)",
+    "tipo": "a"
+  },
+  {
+    "numero": "3",
+    "nombre": "Inicio ",
+    "pie": "Termina COLOCACIÓN.mp3 y la escenografía e intérpretes están colocados",
+    "accion": "Reproducir COSANUESTRA.mp3",
+    "duracion": 1,
+    "detalles": "Comienza la pieza",
+    "tipo": "a"
+  },
+  {
+    "numero": "4",
+    "nombre": "Final",
+    "pie": "Termina COSANUESTRA.mp3",
+    "accion": "Apagar progresivamente luz tenua cálida a oscuro",
+    "duracion": 5,
+    "detalles": "Termina la pieza",
+    "tipo": "l"
+  },
+  {
+    "numero": "5",
+    "nombre": "Saludo",
+    "pie": "3 segundos después del oscuro",
+    "accion": "Encender luz ambiente natural",
+    "duracion": 1,
+    "detalles": "Intérpretes saludan y se van",
+    "tipo": "l"
+  }
+]

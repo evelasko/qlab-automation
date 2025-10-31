@@ -1,0 +1,74 @@
+[
+  {
+    "numero": "#",
+    "nombre": "Nombre",
+    "pie": "Pie",
+    "accion": "Acción",
+    "duracion": 0,
+    "detalles": "Detalles",
+    "tipo": ""
+  },
+  {
+    "numero": "1",
+    "nombre": "INICIO",
+    "pie": "Inicia sin nadie en el escenario",
+    "accion": "Reproducir Joaquín.mp3",
+    "duracion": 0,
+    "detalles": "Comienza la música sin nadie en el escenario",
+    "tipo": "a"
+  },
+  {
+    "numero": "2",
+    "nombre": "LUZ DE INICIO",
+    "pie": "Inicia con la anterior",
+    "accion": "Encender luz ambiente azul",
+    "duracion": 10,
+    "detalles": "Progresivamente se enciende la luz ambiente azul",
+    "tipo": "l"
+  },
+  {
+    "numero": "3",
+    "nombre": "LUZ DE CAMBIO",
+    "pie": "Cundo hay silencio total y Joaquín esta de rodillas",
+    "accion": "Baja la luz azul ",
+    "duracion": 10,
+    "detalles": "Pasa de la luz azul ambiente por un oscurecimiento no total",
+    "tipo": "l"
+  },
+  {
+    "numero": "4",
+    "nombre": "LUZ DE MEDIO",
+    "pie": "Empieza la pieza de musica dentro del MP3 y entra Indira",
+    "accion": "Cambia de luz azul a luz ambiente Ambar",
+    "duracion": 10,
+    "detalles": "Pasa de luz azul a la luz ambiente Ambar",
+    "tipo": "l"
+  },
+  {
+    "numero": "5",
+    "nombre": "LUZ PRE-FINAL",
+    "pie": "Cuando Joaquín e Indira posan en fish y la musica se acaba",
+    "accion": "Baja la luz ambar para empezar a encender la azul",
+    "duracion": 10,
+    "detalles": "Pasa de la luz ambar ambiente por un oscurecimiento para encender progresivamente luz azul",
+    "tipo": "l"
+  },
+  {
+    "numero": "6",
+    "nombre": "FINAL",
+    "pie": "Cuando Joaquín sale del escenario",
+    "accion": "Se apagan todas las luces y se corta el audio Joaquín.mp3",
+    "duracion": 0,
+    "detalles": "Joaquín sale del escenario e inmediatamente se apagan las luces",
+    "tipo": "l"
+  },
+  {
+    "numero": "7",
+    "nombre": "FINAL",
+    "pie": "Cuando Joaquín sale del escenario",
+    "accion": "Se apagan todas las luces y se corta el audio Joaquín.mp3",
+    "duracion": 0,
+    "detalles": "Joaquín sale del escenario e inmediatamente se apagan las luces",
+    "tipo": "f"
+  }
+]

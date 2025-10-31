@@ -1,0 +1,8 @@
+numero,nombre,pie,accion,duracion,detalles,tipo
+1,INICIO,Inicia sin nadie en el escenario,Reproducir Joaquín.mp3,0,Comienza la música sin nadie en el escenario,a
+2,LUZ DE INICIO,Inicia con la anterior,Encender luz ambiente azul,10,Progresivamente se enciende la luz ambiente azul,l
+3,LUZ DE CAMBIO,Cundo hay silencio total y Joaquín esta de rodillas,Baja la luz azul ,10,Pasa de la luz azul ambiente por un oscurecimiento no total,l
+4,LUZ DE MEDIO,Empieza la pieza de musica dentro del MP3 y entra Indira,Cambia de luz azul a luz ambiente Ambar,10,Pasa de luz azul a la luz ambiente Ambar,l
+5,LUZ PRE-FINAL,Cuando Joaquín e Indira posan en fish y la musica se acaba,Baja la luz ambar para empezar a encender la azul,10,Pasa de la luz ambar ambiente por un oscurecimiento para encender progresivamente luz azul,l
+6,FINAL,Cuando Joaquín sale del escenario,Se apagan todas las luces y se corta el audio Joaquín.mp3,0,Joaquín sale del escenario e inmediatamente se apagan las luces,l
+7,FINAL,Cuando Joaquín sale del escenario,Se apagan todas las luces y se corta el audio Joaquín.mp3,0,Joaquín sale del escenario e inmediatamente se apagan las luces,f

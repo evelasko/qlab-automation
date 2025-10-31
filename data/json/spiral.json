@@ -1,0 +1,146 @@
+[
+  {
+    "numero": "#",
+    "nombre": "Nombre",
+    "pie": "Pie",
+    "accion": "Acción",
+    "duracion": 0,
+    "detalles": "Detalles",
+    "tipo": "type"
+  },
+  {
+    "numero": "",
+    "nombre": "Comienzo",
+    "pie": "Cuando las 5 bailarines estan colocado en el centro",
+    "accion": "lanzar el audio \"Spiral\"",
+    "duracion": 0,
+    "detalles": "en entera la musica se queda durante todo la compo",
+    "tipo": "a"
+  },
+  {
+    "numero": "",
+    "nombre": "LA MAÑANA",
+    "pie": "Alina empeza a moverse.",
+    "accion": "directamente despuès de lanzar la musica o a la vez si puedes poner una luz amarillo de ambiante procedente de la rejilla superior, continuamente y cada vez más hasta 00:16 (la voz de la cancion) despuès la luz se queda hasta 02:51",
+    "duracion": 0,
+    "detalles": "la luz amarillo hace como una ambiante de la mañana, medio luz artificial medio luz natural.",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "miedo",
+    "pie": "Cuando la seguna musica de la pista empieza o cuando las 5 bailarines son en fila con las cabezas apoyadas unas en otras",
+    "accion": "efecto estroboscopo blanco (luces intermitentes) de 02:51 hasta 03:34",
+    "duracion": 0,
+    "detalles": "efecto de desilusion luz blanca de hospital",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "EL MEDIODIA",
+    "pie": "cuando los 5 bailarines saltan por diagonal atras",
+    "accion": "luz ambiante naranja de la rejilla superior de 03:35 hasta 04:17",
+    "duracion": 0,
+    "detalles": "la luz naranja una luz mas fuerte qul amarillo anterior",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "interrogacion",
+    "pie": "cada uno se levanta y hace un movimiento intermitente con su mano",
+    "accion": "de nuevo el efecto estroboscopo blanco, (luces intermitentes) de 04:18 hasta 04:39",
+    "duracion": 0,
+    "detalles": "efecto de desilusion luz blanca de hospital",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "reunificacion",
+    "pie": "los cinco bailarines forman un semicírculo, entrelazando sus dedos",
+    "accion": "luz ambiante naranja de la rejilla superior de 4:40 hasta 05:46",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "carrera",
+    "pie": "Dante empeza a correr ",
+    "accion": "de nuevo el efecto estroboscopo blanco, (luces intermitentes) de 05:47 hasta 06:30",
+    "duracion": 0,
+    "detalles": "hasta que todos los corredores se van",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "LA TARDE",
+    "pie": "Los Bailarines estan en grupo en el centro",
+    "accion": "una luz blanca que viene de la rejilla superior de 06:35 hasta 08:16",
+    "duracion": 0,
+    "detalles": "hasta que todos volven al centro pegado",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "LA NOCHE ",
+    "pie": "el grupo hace un movimiento con el brazo derecho",
+    "accion": "una luz rosa ambiante que viene de la rejilla de 08:20 hasta 09:29",
+    "duracion": 0,
+    "detalles": "se continua hasta que los bailarines tienen la cabez abajo",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "bugging",
+    "pie": "Los bailarines hacen movimiento suelto por fuera del circulo y se juntan en los dos bounds del \"high\", cuatro veces",
+    "accion": "dos flash blanco en los bounds de los cuatros \"high\" cunado las bailarines se acercan en el centro para hacer un movimiento robotico seria una segunda en 08:47, 08:54, 09:02 y 09:09",
+    "duracion": 0,
+    "detalles": "en cada boum boum de los cuatros \"high\" en la letra",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "explosion",
+    "pie": "los bailarines en emplazamiento triangulo hacen un movimiento de repeticion mas y mas rapido con la luz",
+    "accion": "flash blanco con el ritmo de la musica crescendo de 09:13 hasta 09:29",
+    "duracion": 0,
+    "detalles": "crescendo con la musica y el movimiento mas rapido",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "sensualidad",
+    "pie": "los bailarines tienes la cabeza abajo",
+    "accion": "estroboscopo de colores de 09:30 hasta 10:00",
+    "duracion": 0,
+    "detalles": "tipo discoteca",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "ternura",
+    "pie": "los bailarines estan en posicion fetal",
+    "accion": "de nuevo luz rosa de ambiante de 10:01 hasta 10:46",
+    "duracion": 0,
+    "detalles": "ambiente ternura",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "adrenalina",
+    "pie": "los bailarines hacen movimiento de swing abajo delante y arriba detras",
+    "accion": "flash blanco con el ritmo de la musica de 10:47 hasta 11:20 (fin de la musica)",
+    "duracion": 0,
+    "detalles": "flash blanco tipo hopital",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "Fin",
+    "pie": "las bailarienes miran arriba",
+    "accion": "oscuridad total, apague",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "l"
+  }
+]

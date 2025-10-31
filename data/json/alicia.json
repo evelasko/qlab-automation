@@ -1,0 +1,299 @@
+[
+  {
+    "numero": "#",
+    "nombre": "Nombre",
+    "pie": "Pie",
+    "accion": "Acción",
+    "duracion": 0,
+    "detalles": "Detalles",
+    "tipo": "Type"
+  },
+  {
+    "numero": "1.1",
+    "nombre": "inicio",
+    "pie": "alicia.mp3 (00:10)",
+    "accion": "cenital centro",
+    "duracion": 3,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "1.2",
+    "nombre": "inicio",
+    "pie": "alicia.mp3 (00:18)",
+    "accion": "luz general morada",
+    "duracion": 2,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "2.1",
+    "nombre": "cambio música ",
+    "pie": "alicia.mp3 (01:10)",
+    "accion": "luz general amarilla ",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "2.2",
+    "nombre": "cambio música ",
+    "pie": "alicia.mp3 (01:25)",
+    "accion": "luz general azul",
+    "duracion": 3,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "2.3",
+    "nombre": "cambio música ",
+    "pie": "alicia.mp3 (01:43)",
+    "accion": "luz general amarilla ",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "2.4",
+    "nombre": "cambio música ",
+    "pie": "alicia.mp3 (02:21)",
+    "accion": "luz general rosa",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "2.5",
+    "nombre": "cambio música ",
+    "pie": "alicia.mp3 (02:54)",
+    "accion": "luz general verde",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "2.6",
+    "nombre": "cambio música ",
+    "pie": "alicia.mp3 (03:21)",
+    "accion": "",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "3",
+    "nombre": "oruga",
+    "pie": "alicia.mp3 (03:39)",
+    "accion": "luz general azul",
+    "duracion": 3,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "",
+    "pie": "",
+    "accion": "cenital central",
+    "duracion": 3,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "4.1",
+    "nombre": "fiesta",
+    "pie": "alicia.mp3 (04:10)",
+    "accion": "estrobos",
+    "duracion": 17,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "4.2",
+    "nombre": "fiesta",
+    "pie": "alicia.mp3 (04:27)",
+    "accion": "luz general azul",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "4.3",
+    "nombre": "fiesta",
+    "pie": "alicia.mp3 (04:43)",
+    "accion": "luz general rosa",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "5",
+    "nombre": "voltereta",
+    "pie": "yaiza corre hacia mike agarrada por joan y daniel",
+    "accion": "cenital derecho abajo",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "6",
+    "nombre": "acrobacia lanzar",
+    "pie": "todos se juntan en el centro detrás para lanzar a yaiza al aire",
+    "accion": "cenital centro atrás",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "7",
+    "nombre": "dúo",
+    "pie": "alicia.mp3 (05:30)",
+    "accion": "cenital central y encender general morada ",
+    "duracion": 3,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "8",
+    "nombre": "entrada cartas",
+    "pie": "alicia.mp3 (06:12)",
+    "accion": "luz general roja y apagar cenital central",
+    "duracion": 3,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "9",
+    "nombre": "subida yaiza",
+    "pie": "tos alrededor de yaiza y la suben con los brazos arriba",
+    "accion": "cenital central ",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "10",
+    "nombre": "bajada yaiza",
+    "pie": "bajan a yaiza y siguen corriendo rodeándola",
+    "accion": "apagar cenital central",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "11",
+    "nombre": "diagonal",
+    "pie": "alicia.mp3 (07:25)",
+    "accion": "luz general rosa",
+    "duracion": 2,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "12",
+    "nombre": "pelea",
+    "pie": "alicia.mp3 (07:45)",
+    "accion": "luz general verde",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "13",
+    "nombre": "trío ",
+    "pie": "alicia.mp3 (08:03)",
+    "accion": "cenital derecha abajo",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "14",
+    "nombre": "salto yaiza",
+    "pie": "alicia.mp3(08:13)",
+    "accion": "apagar cenital derecha abajo y encender cenital izquierdo abajo",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "15",
+    "nombre": "vuelta a la realidad",
+    "pie": "alicia.mp3 (08:26)",
+    "accion": "apagón",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "16",
+    "nombre": "hospital",
+    "pie": "alicia.mp3 (08:54)",
+    "accion": "luz general blanca",
+    "duracion": 3,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "17.1",
+    "nombre": "gato",
+    "pie": "entra joan a interactuar con yaiza",
+    "accion": "luz general morada",
+    "duracion": 2,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "",
+    "pie": "",
+    "accion": "cenital izquierda abajo",
+    "duracion": 2,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "17.2",
+    "nombre": "se va gato",
+    "pie": "se va joan ",
+    "accion": "luz general blanca",
+    "duracion": 2,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "18",
+    "nombre": "entrada padres",
+    "pie": "entran julia y daniel",
+    "accion": "luz general azul",
+    "duracion": 2,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "19.1",
+    "nombre": "final",
+    "pie": "alicia.mp3 (12:12)",
+    "accion": "apagar cenital izquierdo abajo",
+    "duracion": 5,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "",
+    "pie": "",
+    "accion": "apagar luz general azul",
+    "duracion": 5,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "19.2",
+    "nombre": "final",
+    "pie": "alicia.mp3 (12:17)",
+    "accion": "pausar audio alicia.mp3",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "p"
+  }
+]

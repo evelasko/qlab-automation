@@ -1,0 +1,7 @@
+numero,nombre,pie,accion,duracion,detalles,tipo
+1,Comienzo,Bailarina situada en el escenario,"Reproducción de audio ""ConLasGanas.mp3""",0,"Bailarina entra en oscuro y se sitúa en el centro del escenario detrás, cuando esté situada dar play a la musica.",a
+2,Luz cenital,00:15 de la canción,Encender cenital central ,20,15 segundos despues del inicio de la cancion encender el cenital central de manera progresiva (20s) hasta el minutos 0:35 de cancion,l
+3,Luz general,01:35 de la cancion,"Encender luz general (quiero que sea una luz general super suave, que se vea muy tenuemente el espacio) y apagar foco cenital central.",5,"En el minuto 1:35 se encenderá la luz general (muy tenue) y se apagará la luz cenital central, esta acción se desarrollará en 5 segundos (1:35 al 1:40 de la canción)",l
+4,Luz cenital derecha,3:55 de la canción ,Encender luz cenital derecha ,3,"En el minuto 3:55 se encenderá la luz cenital derecha (no se si se apagara la general, tengo que verlo) ",l
+5,Apagar luz cenital derecha,4:17 de la canción,Apagar luz cenital derecha,0,Apagar en el 4:17 la luz cenital derecha (y en el caso de haber apagado antes la general encenderla en este momento),l
+6,Black out,4:37 de la canción ,Apagar todas las luces luces (black out final),10,Black out de una duración aproximada de unos 10 segundos.,l

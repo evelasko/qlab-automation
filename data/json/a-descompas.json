@@ -1,0 +1,101 @@
+[
+  {
+    "numero": "#",
+    "nombre": "Nombre",
+    "pie": "Pie",
+    "accion": "Acción",
+    "duracion": 0,
+    "detalles": "Detalles",
+    "tipo": "type"
+  },
+  {
+    "numero": "1",
+    "nombre": "inicio ariadna sola en escenario ",
+    "pie": "entra ariadna en escena por detras del escenario todo oscuro en silencio ",
+    "accion": "va caminando hacia delante lento segun avanza la sigue un foco rojo a ella con una luz tenue desde arriba cuando termina de girar se apaga la luz",
+    "duracion": 60,
+    "detalles": "sin música ",
+    "tipo": "l"
+  },
+  {
+    "numero": "2",
+    "nombre": "entran las batas de cola ",
+    "pie": "ariadna esta en el centro atras ella se va y por ambas esquinas hay dos personas en bata de cola ",
+    "accion": "segun ella se va a oscuras las dos personas avanzan para delante mientras se ilumina poco a poco una luz tenue hace un efecto sombra ",
+    "duracion": 40,
+    "detalles": "sin música ",
+    "tipo": "l"
+  },
+  {
+    "numero": "3",
+    "nombre": "posicion batas ",
+    "pie": "adelante del todo dos personas  con bata de cola ",
+    "accion": "se apaga la luz cuando una de ellas se santigua , a continuacion una de ellas comienza a taconear y se enciende iluminando solo a ella , despues se ilumina la otra persona cuando taconea ",
+    "duracion": 70,
+    "detalles": "sin música , atras del escenario no hay casi luz ",
+    "tipo": "l"
+  },
+  {
+    "numero": "4",
+    "nombre": "final batas principio solea ",
+    "pie": "se acaba el taconeo y se quedan dos personas adelante con bata de cola en posición de sirena ",
+    "accion": "cuando las dos personas acaban de taconear sube la luz y empieza a iluminarse todo más de mitad del escenario adelante atrás no hay luz porque Julia estará escondida ",
+    "duracion": 40,
+    "detalles": "cuando las dos interpretes acaban de taconear  dan una vuelta y se quedan quietas empieza a sonar la música , es la primera  interacion que hay con musica todo lo anterio es silencio ",
+    "tipo": "a"
+  },
+  {
+    "numero": "5",
+    "nombre": "principio letra solea ",
+    "pie": "Las batas se juntas haciendo cortina y Julia se posiciona justo detrás ",
+    "accion": "Las batas se abren y sale Julia mientras va caminando hacia delante un foco la ilumina y la sigue desde arriba,  la luz sube de intensidad y se ilumina todo cuando las tres personas comienzan a bailar ",
+    "duracion": 120,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "6",
+    "nombre": "final solea ",
+    "pie": "Julia acaba en el centro con el maton hacia arriba hay un silencio ",
+    "accion": "Julia acaba en el centro cob el manton hacia arriba con un foco que sólo la ilumina a ella segun baja los brazos la luz va bajando , hay un silencio y por una esquina entra mike segun va andando hacia ella le sigue un foco , cuando ambos ya están en el escenario y empieza a sonar la canción [ di mi nombre Rosalía] se va iluminando más el escenario de forma tenue ",
+    "duracion": 30,
+    "detalles": "cuando mike sale por una esquina empieza a sonar la musica ",
+    "tipo": "l"
+  },
+  {
+    "numero": "7",
+    "nombre": "final dúo ",
+    "pie": "ambos intérpretes acaban en el centro la luz sólo los enfoca a ellos dos ",
+    "accion": "ambos terminan en el centro con un foco que les enfoca a ellos , cuando terminan hay un silencio después de unos segundos ella se va y mike se queda solo en el centro con una luz para el solo , después de unos segundos entra Julia por una esquina ",
+    "duracion": 45,
+    "detalles": "cuando Julia entra empieza  la música ",
+    "tipo": "l"
+  },
+  {
+    "numero": "8",
+    "nombre": "empiece de verde ",
+    "pie": "la interprete se va y se queda mike solo en el centro unos segundos en silencio después sale Julia por una esquina ",
+    "accion": "sale Julia por una esquina y se ilumina por donde ella va saliendo ambos interpretes se juntan en el centro un cenital los ilumina ",
+    "duracion": 20,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "9",
+    "nombre": "posiciones elenco ",
+    "pie": "todos los demas interpretes salen desde atrás del escenario caminando para ir a su posición segun van avanzando se va iluminando todo detrás ",
+    "accion": "cada interprete sale a un tiempo desde un sitio desde atrás lentamente poco a poco la parte de atrás del escenario se ilumina quedando todo iluminado ",
+    "duracion": 80,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "10",
+    "nombre": "final compo ",
+    "pie": "todos los interpretes hacen una piña en el centro,  desde la parte de atrás Julia lanzara el manton y mike lo cogerá al vuelo cuando mike ",
+    "accion": "cuando mike coge el manton al vuelo la luz baja y da más intensidad a mike que al resto de interpretes ya que será el único que mire al público ",
+    "duracion": 8,
+    "detalles": "",
+    "tipo": "l"
+  }
+]

@@ -1,0 +1,443 @@
+[
+  {
+    "numero": "#",
+    "nombre": "Nombre",
+    "pie": "Pie",
+    "accion": "Acción",
+    "duracion": 0,
+    "detalles": "Detalles",
+    "tipo": "type"
+  },
+  {
+    "numero": "1",
+    "nombre": "1.1 Inicio",
+    "pie": "Intérpretes colocados en medio de escenario",
+    "accion": "Luz cenital centro, baja intensidad",
+    "duracion": 0,
+    "detalles": "La duración depende de los intérpretes. Los dos se separarán hacia un lado cada uno, cuando vuelvan a juntarse con un abrazo cambia la acción.",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "1.2 Inicio",
+    "pie": "Intérpretes en medio de escenario abrazados",
+    "accion": "Luz roja general y se apaga luz cenital centro anterior",
+    "duracion": 5,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "2",
+    "nombre": "2.1 Veneno",
+    "pie": "Intérpretes en medio de escenario abrazados",
+    "accion": "Play audio \"Veneno.1ºcompo.mp3\",se enciende luz ambiente general cálida y progresivamente se va apagando la luz roja anterior",
+    "duracion": 28,
+    "detalles": "",
+    "tipo": "a"
+  },
+  {
+    "numero": "",
+    "nombre": "2.2 Veneno",
+    "pie": "Veneno.1ºcompo.mp3 (1:52)",
+    "accion": "Se apaga progresivamente luz ambiente general",
+    "duracion": 2,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "2.3 Veneno",
+    "pie": "Veneno.1ºcompo.mp3 (1:54)",
+    "accion": "Se enciende luz roja general",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "2.3 Veneno",
+    "pie": "Veneno.1ºcompo.mp3 (2:06)",
+    "accion": "Se enciende progresivamente luz calida general",
+    "duracion": 4,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "2.4 Veneno",
+    "pie": "Veneno.1ºcompo.mp3 (2:21)",
+    "accion": "Se apaga luz roja y va bajando progresivamente la intensidad de la luz cálida general",
+    "duracion": 5,
+    "detalles": "En esta acción los intérpretes estarían colocados a la derecha del escenario, él de frente al público mientras que le agarra de una pierna y de un brazo a ella que se encuentra a su lado de espaldas",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "2.5 Veneno",
+    "pie": "Veneno.1ºcompo.mp3 (2:27)",
+    "accion": "Se apaga la luz cálida general y se enciende una luz cenital cálida en el lado derecho",
+    "duracion": 1,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "2.6 Veneno",
+    "pie": "Veneno.1ºcompo.mp3 (2:28)",
+    "accion": "Se apaga progresivamente de la luz cenital cálida derecha ",
+    "duracion": 9,
+    "detalles": "Hasta acabar canción",
+    "tipo": "l"
+  },
+  {
+    "numero": "3",
+    "nombre": "3.1 Miedo",
+    "pie": "El intérprete ha salido de escena",
+    "accion": "Aparece poco a poco luz roja general y se queda con baja intensidad",
+    "duracion": 4,
+    "detalles": "La duración dependerá de las intérpretes.Se queda ella sola en escena y aparecerá otra intérprete.",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "3.2 Miedo",
+    "pie": "La intérprete acorrala a la protagonista y esta se sienta en el suelo",
+    "accion": "Se apaga luz roja general progresivamente",
+    "duracion": 3,
+    "detalles": "Se queda mirándola mientras que se apaga la luz.Una vez apagada la luz la chcia que quedó de pie irá al centro a colocarse en el suelo para empezar con lo siguiente",
+    "tipo": "l"
+  },
+  {
+    "numero": "4",
+    "nombre": "4.1 Bagdad",
+    "pie": "La chica que acababa de entrar está colocada en el suelo en el centro",
+    "accion": "Play audio \"Bagdad.2ºcompo.mp3\" y se enciende luz cenital centro atrás roja",
+    "duracion": 1,
+    "detalles": "Una vez ella colocada en el centro empieza esta acción",
+    "tipo": "a"
+  },
+  {
+    "numero": "",
+    "nombre": "4.2 Bagdad",
+    "pie": "Bagdad.2ºcompo.mp3 (0:27)",
+    "accion": "Se apaga progresivamente la luz cenital roja y en el lado derecho del escenario se enciende luz cálida mientras que se apaga la otra con intensidad media",
+    "duracion": 4,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "4.3 Bagdad",
+    "pie": "Bagdad.2ºcompo.mp3 (0:50)",
+    "accion": "Se apagan luces anteriores y se enciende luz azul en el lado derecho",
+    "duracion": 1,
+    "detalles": "La accción permanece hasta que va a dejar el mantón al lado de la chica",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "4.4 Bagdad",
+    "pie": "Bagdad.2ºcompo.mp3 (1:15)",
+    "accion": "Se enciende luz cenital centro blanca",
+    "duracion": 1,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "4.5 Bagdad ",
+    "pie": "Bagdad.2ºcompo.mp3 (1:39)",
+    "accion": "Se apaga luz azul",
+    "duracion": 1,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "4.6 Bagdad",
+    "pie": "Bagdad.2ºcompo.mp3 (2:02)",
+    "accion": "Se apaga luz cenital blanca y se va a encender con poca intensidad una luz cenital roja en la parte izquierda alante ",
+    "duracion": 1,
+    "detalles": "Aqui suenan unos latidos y una de las intépretes se va de escena",
+    "tipo": "l"
+  },
+  {
+    "numero": "5",
+    "nombre": "5.1 Luna",
+    "pie": "La intérprete va a caminar con el matón hacia atrás",
+    "accion": "Play audio \"Judeline.3ºcompo.mp3\"",
+    "duracion": 1,
+    "detalles": "",
+    "tipo": "a"
+  },
+  {
+    "numero": "",
+    "nombre": "5.2 Luna",
+    "pie": "Judeline.3ºcompo.mp3 (0:30)",
+    "accion": "Se apaga la luz roja en progresión",
+    "duracion": 3,
+    "detalles": "Con la música se entiende bastante bien",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "5.3 Luna",
+    "pie": "Judeline.3ºcompo.mp3 (0:34)",
+    "accion": "Luz general cálida intensidad media con flashes de diferentes focos con distintos colores",
+    "duracion": 1,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "5.4 Luna",
+    "pie": "Judeline.3ºcompo.mp3 (1:00)",
+    "accion": "Se apagan los flashes pero sigue la luz general cálida",
+    "duracion": 1,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "5.5 Luna",
+    "pie": "Judeline.3ºcompo.mp3 (1:06)",
+    "accion": "Sube la intensidad de la luz ",
+    "duracion": 3,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "5.6 Luna",
+    "pie": "Judeline.3ºcompo.mp3 (1:09)",
+    "accion": "Se enciende luz blanca ",
+    "duracion": 1,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "5.7 Luna",
+    "pie": "Judeline.3ºcompo.mp3 (1:20)",
+    "accion": "Se enciende y se apaga en un instante luz roja general",
+    "duracion": 1,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "5.8 Luna",
+    "pie": "Judeline.3ºcompo.mp3 (1:24)",
+    "accion": "Baja la intensidad de la luz cálida y se apaga la blanca",
+    "duracion": 1,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "5.9 Luna",
+    "pie": "Judeline.3ºcompo.mp3 (1:25)",
+    "accion": "Flashes de luces rojas y blancas",
+    "duracion": 1,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "5.10 Luna ",
+    "pie": "Judeline.3ºcompo.mp3 (1:29)",
+    "accion": "Flashes de luces rojas y blancas ",
+    "duracion": 1,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "5.11 Luna",
+    "pie": "Judeline.3ºcompo.mp3 (1:33)",
+    "accion": "Flashes de luces rojas y blancas",
+    "duracion": 1,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "5.12 Luna",
+    "pie": "Judeline.3ºcompo.mp3 (1:40)",
+    "accion": "Se apaga la luz cálida y se enciende luz roja general",
+    "duracion": 1,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "5.13 Luna",
+    "pie": "Judeline.3ºcompo.mp3 (1:44)",
+    "accion": "Se apaga luz roja general y se enciende luz cálida ",
+    "duracion": 1,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "5.14 Luna ",
+    "pie": "Judeline.3ºcompo.mp3 (1:49)",
+    "accion": "Flashes rojos lado derecho ",
+    "duracion": 1,
+    "detalles": "Están bailando un dúo",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "5.15 Luna ",
+    "pie": "Judeline.3ºcompo.mp3 (2:04)",
+    "accion": "Flashes rojos lado izquierdo",
+    "duracion": 1,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "5.16 Luna ",
+    "pie": "Judeline.3ºcompo.mp3 (2:09)",
+    "accion": "Flashes rojos en el centro",
+    "duracion": 1,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": " 5.17 Luna",
+    "pie": "Judeline.3ºcompo.mp3 (2:11)",
+    "accion": "Se apaga luz roja y empiezan a haber flashes blancos por todo el escenario muy rápidos",
+    "duracion": 8,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "5.18 Luna ",
+    "pie": "Judeline.3ºcompo.mp3 (2:19)",
+    "accion": "Paran los flashes y se enciende una luz cenital cálida en el centro que va apagándose progresivamente",
+    "duracion": 7,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "5.19 Luna",
+    "pie": "Judeline.3ºcompo.mp3 (2:26)",
+    "accion": "Se enciende luz general cálida y siguen habiendo flashes rojos con la música",
+    "duracion": 15,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "5.20 Luna ",
+    "pie": "Judeline.3ºcompo.mp3 (2:41)",
+    "accion": "Se apaga luz general cálida,se enciende luz general roja y hay flashes blancos pero mucho más pesados",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "5.21 Luna ",
+    "pie": "Judeline.3ºcompo.mp3 (3:09)",
+    "accion": "Parn los flashes ",
+    "duracion": 1,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "5.22 Luna ",
+    "pie": "Judeline.3ºcompo.mp3 (3:12)",
+    "accion": "Empieza apagarse progresivamente la luz roja hasta terminar la canción",
+    "duracion": 5,
+    "detalles": "Una vez terminada se quedan a osuras para que salgan todos los intérpretes menos la protagonista y que entre otro intérprete. ",
+    "tipo": "l"
+  },
+  {
+    "numero": "6",
+    "nombre": "6.1 Oscuro",
+    "pie": "Acaba audio anterior",
+    "accion": "A oscuras",
+    "duracion": 0,
+    "detalles": "La duración dependerá de los intérpretes,una vez le pongan venda en los ojos y este salga de escena comenzará l siguiente acción",
+    "tipo": "l"
+  },
+  {
+    "numero": "7",
+    "nombre": "7.1 Reencuentro",
+    "pie": "Sale intérprete de escena y entra otro",
+    "accion": "Play audio \"Final.4ºcompo.mp3\" mientras se enciende progresivamente luz general cálida",
+    "duracion": 7,
+    "detalles": "",
+    "tipo": "a"
+  },
+  {
+    "numero": "",
+    "nombre": "7.2 Reencuentro",
+    "pie": "Final.4ºcompo.mp3 (0:08)",
+    "accion": "Pondremos flashes rojos como los anteriores salteados)",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "7.3 Reencuentro",
+    "pie": "Final.4ºcompo.mp3 (0:23)",
+    "accion": "Paran los flashes,se apaga luz general y se enciende luz cenital roja en mitad del escenario)",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "7.4 Reencuentro",
+    "pie": "Final.4ºcompo.mp3 (0:31)",
+    "accion": "Se apaga luz cenital roja, vuelve luz general cálida con los flashes rojos",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "7.5 Reencuentro",
+    "pie": "Final.4ºcompo.mp3 (0:47)",
+    "accion": "Paran los flashes y se enciende progresivamente la luz roja a la vez la luz general va disminuyendo su intensidad",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "7.6 Reencuentro",
+    "pie": "Final.4ºcompo.mp3 (0:56)",
+    "accion": "Se apaga progresivamente la luz roja, a su vez aparece luz cenital cálida en el centro y la luz general se apaga",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "8",
+    "nombre": "8.1 Fin",
+    "pie": "Cuando se besen",
+    "accion": "Se apaga la luz ",
+    "duracion": 2,
+    "detalles": "Una vez se acaba la música de la anterior acción, entran dos intérpretes a quitarles la venda de los ojos, aquí es cuando ellos se besan.",
+    "tipo": "l"
+  },
+  {
+    "numero": "9",
+    "nombre": "9.1 Saludo",
+    "pie": "Entran todos al escenario",
+    "accion": "Se enciende luz general ",
+    "duracion": 0,
+    "detalles": "Saludan y se van",
+    "tipo": "l"
+  }
+]

@@ -1,0 +1,12 @@
+numero,nombre,pie,accion,duracion,detalles,tipo
+1,Comienzo,Cuando estén colocados,Reproducir audio,0,Se colocan en oscuro y comienza la musica,a
+2,Foco circular arriba,Junto con la anterior,Enciende foco principal arriba,34,hasta que se colocan en filas,l
+3,Foco ambiental,Cuando estén en filas,Enciende foco ambiental,22,Cuando estén de frente en 3 filas,l
+4,"Foco principal, central",Cuando este solo 1,Se enciende el foco del medio ,25,solo 1 persona,l
+5,foco lateral clara,cuando se junten la pareja,"se enciende un foco lateral, en diagonal, que sea de luz clara",0,,l
+6,foco principal,Que sea un foco general,"Foco general de luz fuerte, con la 3 cancion",0,en grupo,l
+7,foco flash,cuando esten en linea,,12,en fila,l
+8,foco frontal,caundo esten en grupo,foco frontal clara,38,en grupo,l
+9, foco general,cuando se separen,foco general fuerte,20,,l
+10,foco general claro,cuando empiece la 4 cancion,Foco general claro,245,toda la cancion,l
+11,foco arriba circular,caundo se abracen,foco arriba circular,8,,l

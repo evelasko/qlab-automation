@@ -1,0 +1,20 @@
+numero,nombre,pie,accion,duracion,detalles,tipo
+1,Comienzo,Cuando estén colocadas, reproducir audio coreografía.mp3,0,Se colocan en oscuro y suena la canción de audio coreografía.mp3,a
+2,Presentación Paula,Justo cuando suena audio y Paula empieza a bailar,luz roja iluminando solo a Paula,4,"Una vez se reproduzca el audio, encender luz roja solo sobre Paula cuando empiece a bailar.",l
+3,Presentación Marivi,Paula termina de bailar y empieza Marivi a bailar,se apaga luz roja de Paula y se enciende luz roja sobre Marivi,4,Se apaga la luz roja de Paula para encender luz roja sobre Marivi cuando empiece a bailar.,l
+4,Presentación Isabeau,Marivi termina de bailar y empieza Isabeau a bailar,se apaga lus roja de Marivi y se enciende luz roja sobre Isabeau,4,Se apaga la luz roja de Marivi para encender luz roja sobre Isabeau cuando empiece a bailar.,l
+5,Presentación Angelica,Isabeau termina de bailar y empieza Angelica a bailar,se apga luz roja de Isabeau y se enciende luz roja sobre Angelica,4,Se apaga la luz roja de Isabeau para encender luz roja sobre Angelica cuando empiece a bailar.,l
+6,Presentación Julia,Angelica termina de bailar y empieza Julia a bailar,se apaga luz roja de Angelica y se enciende luz roja sobre Julia,4,Se apaga la luz roja de Angelica para encender luz roja sobre Julia cuando empiece a bailar.,l
+7,Baile conjunto fuerte,19seg,se apaga luz roja de Julia y se enciende luz blanca para todas,14,Se apaga luz roja de Julia para encender luz blanca cuando empiecen todas a bailar.,l
+8,Momentos poses,33seg,se apaga luz blanca y se enciende luz roja general para todas,11,se apaga luz blanca para encender luz roja para todas.,l
+9,Baile conjunto fuerte 2,44seg,se apaga luz roja y se enciende luz blanca general para todas,14,se apaga luz roja y se enciende luz blanca en general para todas,l
+10,Apagón,58seg,se apagan todas las luces y se queda oscuro,2,se apagan todas las luces y se queda oscuro,l
+11,Música tranquila,1min y 02seg,se enciende progresivamente luz ámbar general,20,se enciende luz ámbar progresivamente.,l
+12,Apagón 2,1min y 22seg,se apagan todas las luces y se queda oscuro,5,se apagan todas las luces y se queda totalmente oscuro.,l
+13,Baile conjunto chill,1min y 29seg,se enciende luz blanca general,72,se enciende luz blanca general,l
+14,Momento sexi y canones,2min y 41seg,se apaga luz blanca general y se enciende luz roja general,21,se apaga luz blanca general para encender luz roja general.,l
+15,Baile conjunto chill 2,3min y 02seg,se apaga luz roja general para encender luz blanca general,22,se apaga luz roja general para encender luz blanca general.,l
+16,Apagón 2,3min y 24seg,se apagan todas las luces y se queda oscuro,1,"se apagan todas las luces y se queda oscuro, como si fuese un apaga y enciende rápido",l
+17,Baile conjunto chill 3,3min y 25seg,se enciende progresivamente luz ámbar general,18,se enciende progresivamente luz ámbar.,l
+18,Caminata a círculo,3min y 43sg, se va apagando progresivamente luz ámbar general pero se queda luz en forma de círculo en el centro,15,"se va apagando progresivamente luz ámbar general, pero se queda luz ámbar en forma de círculo en el centro del escenario.",l
+19,Final,3min y 58sg,se va apagando progresivamente luz en forma de círculo del centro.,13,se va apagando progresivamente luz en forma de círculo del centro.,l

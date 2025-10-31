@@ -1,0 +1,41 @@
+numero,nombre,pie,accion,duracion,detalles,tipo
+1,Principio,Cuando estén colocados,Reproducir el audio de la canción,0,Se colocan en oscuro y empieza la música,a
+2,Luces,Junto con la anterior,Encender progresivamente la iluminación,2,Comienza la música y se va encendiendo la luz,l
+3,Fuera luces,Según la música,Apagar progresivamente la iluminación,2,Se va apagando la luz a medida que la música cambia de tono,l
+4,Luces,Después de la anteior,Encender progresivamente la iluminación,2,Suena la música y se va encendiendo la luz,l
+5,Fuera luces,Según la música,Apagar progresivamente la iluminación,2,Se va apagando la luz a medida que la música cambia de tono,l
+6,Luces,Después de la anterior,Encender progresivamente la iluminación,2,Suena la música y se va encendiendo la luz,l
+7,Fuera luces,Según la música,Apagar progresivamente la iluminación,2,Se va apagando la luz a medida que la música cambia de tono,l
+8,Luces,Después de la anterior,Encender progresivamente la iluminación,2,Suena la música y se va encendiendo la luz,l
+9,Bajada luces,"0:00:26, cuando los interpretes caen",Bajar la intensidad de las luces,3,Los interpretes se caen y mientras cambian de posición la luz cambia con ellos,l
+10,Niebla brillante,"0:00:42, cuando los interpretes saltan",Iluminar levemente la parte del suelo de la zona de delante,0,Joan empieza a bailar por la parte de delante del escenario y hay una leve luz en el ambiente,l
+11,Cenital,Con la anterior,Cambiar la iluminación anterior por un cenital central,5,Los interpretes saltan y cambian de posición al centro donde les ilumina un círculo de luz cenital,l
+12,Fuera cenital,Sat Dec 30 1899 00:01:10 GMT-0014 (Central European Standard Time),Quitar la luz cenital central,0,La luz cenital se va cuendo todos los interpretes se empiezan a esparcir ,l
+13,Luces parpadeantes,Con la anterior,"Teniendo de base una luz leve que ilumina la zona del suelo, encender y apagar repetidamente esa luz",0,Los bailarines bailan y a veces se les ve y otras no porque las luces van y vienen,l
+14,Luces en el lado derecho,Sat Dec 30 1899 00:01:38 GMT-0014 (Central European Standard Time),Iluminar la zona derecha con una luz leve,0,El grupo de chicas baila en el lado derecho y están iluminadas por la luz,l
+15,Luces van al izquierdo,Sat Dec 30 1899 00:01:38 GMT-0014 (Central European Standard Time),Llevar la luz de derecha a izquierda,4,Las chicas bailan en la derecha y cuando bailan los chicos en la izquierda la luz los ilumina,l
+16,Luz izquierda fuera,Sat Dec 30 1899 00:01:42 GMT-0014 (Central European Standard Time),Quitar progresivamente la luz de la izquierda ,2,Los chicos bailan y la luz de su lado se va apagan,l
+17,Luz derecha,Sat Dec 30 1899 00:01:42 GMT-0014 (Central European Standard Time),Hacer aparecer la leve luz de la derecha ,0,Las chicas vuelven a bailar y quedan iluminadas,l
+18,Luces van al izquierdo,Sat Dec 30 1899 00:01:42 GMT-0014 (Central European Standard Time),Llevar la luz de derecha a izquierda,4,Cuando se mueven los chicos en la izquierda la luz los ilumina,l
+19,Luces arriba,Sat Dec 30 1899 00:01:46 GMT-0014 (Central European Standard Time),Iluminar toda la zona superior del escenario,0,"Bailan todos a la vez y la luz los ilumina a todos desde la parte del público, quedando el fondo del escenario más oscuro",l
+20,Apagón ,"0:02:06, cuando se cae al suelo el grupo de la derecha delante",Apagar de golpe to tipo de luz que haya estado encendida en ese momento,0,"Dante hace su solo y cuando el cantante dice ""cursed too"" todos se caen al suelo",l
+21,Encender luces detrás,Con la anterior,Encender una luz que ilumine la parte de atrás de la escena,0,Se iluminando a Julia y Joan que bailan detrás,l
+22,Apagón ,Sat Dec 30 1899 00:02:34 GMT-0014 (Central European Standard Time),Apagar todas las luces de golpe,0,"En el minuto 2,34 de la canción todas las luces se apagan",l
+23,Ambiente de tormenta,Con la anterior,Encender y apagar aleatoriamente las luces ,11,"A partir del minuto 2,34 hay encendido y apagado de luces aleatorio hasta que las bailarinas se colocan en su posición,  dando pequeños vistazos de lo que pasa en el escenario pero con más tiempos de oscuridad que de luz ",l
+24,Encendido,Sat Dec 30 1899 00:02:43 GMT-0014 (Central European Standard Time),Encender progresivamente el contraluz,2,El contraluz se va encendiendo y se ven a las chicas en su posición,l
+25,Ambiente de rayos,Sat Dec 30 1899 00:03:33 GMT-0014 (Central European Standard Time),Variar de intensidad la iluminación,7,"Durante el ambiente de rayos la iluminación subirá y bajará de intensidad constantemente, jugando con la luminosidad de la escena y dándole un ambiente de inestabilidad",l
+26,Apagar contraluz,Con la anterior,Apagar contraluz,0,El contraluz desaparece,l
+27,Encender iluminación normal,Sat Dec 30 1899 00:03:40 GMT-0014 (Central European Standard Time),Encender la iluminación general del escenario,0,"Se enciende la iluminación normal y todo está lleno de luz, como si de repende hubiera salido el sol después de toda la tormenta",l
+28,Apagar ambiente de rayos,Con la anterior,Apagar el ambiente de rayos,0,Al mismo tiempo que se enciende la iluminación normal se apaga el ambiente de rayos,l
+29,Apagar iluminación normal,Sat Dec 30 1899 00:04:07 GMT-0014 (Central European Standard Time),Apagar la iluminación que estaba,0,Se apaga la iluminación normal cuando se encienden las luces estroboscópicas,l
+30,Luces estroboscópicas,Sat Dec 30 1899 00:04:07 GMT-0014 (Central European Standard Time),Apagar y encender repetidamente las luces ,13,"Las luces estroboscópicas duran 13 segundos y se ponen cuando se apaga la iluminación normal, dan un ambiente de locura y confusión en donde no se ve con claridad lo que pasa en el escenario",l
+31,Apagón ,Sat Dec 30 1899 00:04:20 GMT-0014 (Central European Standard Time),Apagar todas las luces de golpe,0,Se queda todo a oscuras,l
+32,Luces,Sat Dec 30 1899 00:04:22 GMT-0014 (Central European Standard Time),Encender progresivamente la iluminación,2,Suena la música y se va encendiendo la luz,l
+33,Fuera luces,Según la música,Apagar progresivamente la iluminación,2,Se va apagando la luz a medida que la música cambia de tono,l
+34,Luces,Después de la anteior,Encender progresivamente la iluminación,2,Suena la música y se va encendiendo la luz,l
+35,Fuera luces,Según la música,Apagar progresivamente la iluminación,2,Se va apagando la luz a medida que la música cambia de tono,l
+36,Luces,Después de la anteior,Encender progresivamente la iluminación,2,Suena la música y se va encendiendo la luz,l
+37,Fuera luces,Según la música,Apagar progresivamente la iluminación,2,Se va apagando la luz a medida que la música cambia de tono,l
+38,Luces,Después de la anteior,Encender progresivamente la iluminación,2,Suena la música y se va encendiendo la luz,l
+39,Fuera luces,Según la música,Apagar progresivamente la iluminación,2,Se va apagando la luz a medida que la música cambia de tono,l
+40,Iluminación normal,Cuando acabe la pista de audio y la gente aplauda,Encender la iluminación general del escenario progresivamente,3,Se encienden las luces cuando se acaba la canción,l

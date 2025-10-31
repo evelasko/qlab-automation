@@ -1,0 +1,254 @@
+[
+  {
+    "numero": "#",
+    "nombre": "Nombre",
+    "pie": "Pie",
+    "accion": "Acción",
+    "duracion": 0,
+    "detalles": "Detalles",
+    "tipo": "type"
+  },
+  {
+    "numero": "",
+    "nombre": "COMIENZO",
+    "pie": "Cuando Lara y Cristina se hayan colocado en las sillas",
+    "accion": "Se enciende un foco cenital central (luz ambiente)",
+    "duracion": 5,
+    "detalles": "Este foco iluminará una maleta y un bolso. Se ubica en primera línea del escenario.",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "LUCES 1",
+    "pie": "Después de la anterior",
+    "accion": "Se encienden a la vez dos focos cenitales a lado izquierdo (luz cálida) y a lado derecho (luz fría)",
+    "duracion": 3,
+    "detalles": "Cada foco iluminará una silla. Se ubican a la mitad del escenario, uno a cada lado.",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "MÚSICA",
+    "pie": "Justo cuando Lara y Cristina \"tocan\" las pantallas de los móviles grandes",
+    "accion": "Se reproduce el audio Éldicefemenino.mp3",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "a"
+  },
+  {
+    "numero": "",
+    "nombre": "FIN CRISTINA 1",
+    "pie": "Sat Dec 30 1899 07:48:05 GMT-0014 (Central European Standard Time)",
+    "accion": "Se apaga el foco cenital derecho",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "FIN LARA 1",
+    "pie": "Sat Dec 30 1899 07:48:16 GMT-0014 (Central European Standard Time)",
+    "accion": "Se apaga el foco cenital izquierdo",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "LUCES CRISTINA 2",
+    "pie": "Sat Dec 30 1899 07:48:17 GMT-0014 (Central European Standard Time)",
+    "accion": "Se enciende el foco cenital derecho con luz cálida",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "LUCES LARA 2",
+    "pie": "Sat Dec 30 1899 07:48:50 GMT-0014 (Central European Standard Time)",
+    "accion": "Se enciende el foco cenital izquierdo con luz cálida",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "FIN LARA 2",
+    "pie": "Sat Dec 30 1899 07:51:03 GMT-0014 (Central European Standard Time)",
+    "accion": "Se apaga el foco cenital izquierdo",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "LUCES CRISTINA 3",
+    "pie": "Sat Dec 30 1899 07:51:03 GMT-0014 (Central European Standard Time)",
+    "accion": "Cambia la tonalidad del foco cenital derecho a luz fría",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "LUCES LARA 3",
+    "pie": "Sat Dec 30 1899 07:51:34 GMT-0014 (Central European Standard Time)",
+    "accion": "Se enciende el foco cenital izquierdo con luz fría",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "FIN CRISTINA 3",
+    "pie": "Sat Dec 30 1899 07:52:49 GMT-0014 (Central European Standard Time)",
+    "accion": "Se apaga el foco cenital derecho",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "FIN LARA 3",
+    "pie": "Sat Dec 30 1899 07:52:53 GMT-0014 (Central European Standard Time)",
+    "accion": "Se apaga el foco cenital izquierdo",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "FIN MALETA 3",
+    "pie": "Sat Dec 30 1899 07:53:00 GMT-0014 (Central European Standard Time)",
+    "accion": "Se apaga el foco cenital central de delante",
+    "duracion": 5,
+    "detalles": "El foco que iluminaba la maleta y el bolso",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "LUCES 4",
+    "pie": "Sat Dec 30 1899 07:53:05 GMT-0014 (Central European Standard Time)",
+    "accion": "Se enciende un foco cenital central a la mitad del escenario (luz ambiente)",
+    "duracion": 4,
+    "detalles": "El foco iluminará un móvil grande amarillo ubicado justo en el centro del escenario",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "LUCES CRISTINA + LARA 4",
+    "pie": "Sat Dec 30 1899 07:53:09 GMT-0014 (Central European Standard Time)",
+    "accion": "Se encienden los focos cenitales izquierdo y derecho (luz ambiente)",
+    "duracion": 0,
+    "detalles": "Estos focos iluminarán a Lara y a Cristina, que estarán a cada lado del móvil",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "PARPADEO 1",
+    "pie": "Sat Dec 30 1899 07:53:22 GMT-0014 (Central European Standard Time)",
+    "accion": "La luz del foco cenital izquierdo parpadea lentamente ",
+    "duracion": 5,
+    "detalles": "El foco que ilumina a Lara",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "FIN PARPADEO 1",
+    "pie": "Sat Dec 30 1899 07:53:27 GMT-0014 (Central European Standard Time)",
+    "accion": "La luz del foco cenital izquierdo vuelve a iluminar normal",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "PARPADEO 2",
+    "pie": "Sat Dec 30 1899 07:54:23 GMT-0014 (Central European Standard Time)",
+    "accion": "La luz del foco cenital derecho parpadea lentamente",
+    "duracion": 5,
+    "detalles": "El foco que ilumina a Cristina",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "FIN PARPADEO 2",
+    "pie": "Sat Dec 30 1899 07:54:27 GMT-0014 (Central European Standard Time)",
+    "accion": "La luz del foco cenital derecho vuelve a iluminar normal",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "PARPADEO 3",
+    "pie": "Sat Dec 30 1899 07:55:14 GMT-0014 (Central European Standard Time)",
+    "accion": "La luz del foco cenital central parpadea lentamente",
+    "duracion": 7,
+    "detalles": "El foco que ilumina el móvil amarillo",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "FIN PARPADEO 3",
+    "pie": "Sat Dec 30 1899 07:55:21 GMT-0014 (Central European Standard Time)",
+    "accion": "La luz del foco cenital central vuelve a iluminar normal",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "CAMPANAS",
+    "pie": "Cuando comienzan a escucharse las campanadas",
+    "accion": "Las luces de los focos izquierdo y derecho se encienden y se apagan con cada campanada",
+    "duracion": 0,
+    "detalles": "Por cada campanada, un foco se mantiene encendido y el otro se apaga. Con la siguiente campanada ocurre al revés, con la siguiente al contrario, y así hasta que finalizan las campanadas",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "FIN LUCES 4",
+    "pie": "Sat Dec 30 1899 07:55:40 GMT-0014 (Central European Standard Time)",
+    "accion": "Se apagan todos los focos",
+    "duracion": 2,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "LUCES 5",
+    "pie": "Sat Dec 30 1899 07:55:49 GMT-0014 (Central European Standard Time)",
+    "accion": "Luz ambiente por todo el espacio",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "INICIO CALIDEZ",
+    "pie": "Sat Dec 30 1899 07:56:31 GMT-0014 (Central European Standard Time)",
+    "accion": "La luz comienza a tornarse cada vez más cálida",
+    "duracion": 20,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "CALIDEZ",
+    "pie": "Sat Dec 30 1899 07:59:51 GMT-0014 (Central European Standard Time)",
+    "accion": "La luz alcanza la máxima saturación",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "",
+    "nombre": "FIN LUCES 5 + FINAL",
+    "pie": "Sat Dec 30 1899 08:00:01 GMT-0014 (Central European Standard Time)",
+    "accion": "La luz se va apagando lentamente hasta llegar al oscuro",
+    "duracion": 10,
+    "detalles": "",
+    "tipo": "l"
+  }
+]

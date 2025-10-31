@@ -1,0 +1,11 @@
+numero,nombre,pie,accion,duracion,detalles,tipo
+1,Inicio,Fin del audio de introducción,Reproducir audio compo daniela.mp3,0,Se reproduce el audio mientras las bailarinas están colocadas fuera de escena,a
+2,Pregunta,Fin del audio de introducción,Se enciende una luz cenital,0,Se enciende la luz cenital en el centro del escenario vacío ,l
+3,Venezuela,00:10.000,Apaga cenital enciende luz ambiente de dia,12,Se enciende progresivamente la luz (ambar) de ambiente de día,l
+4,#Sádico,01:45.000,Fin luz ambiente encienden luces azules y blancas,0,Se encienden luces azules con luces blancas,l
+5,Caracas en el 2000,03:36.000,Encienden luces amarillas,8,Se encienden progresivamente unas luces de tonalidades amarillas,l
+6,Estadio,05:13.500,Encienden luces blancas,0,se encienden luces blancas como si fuese un estadio de beisbol,l
+7,Juana Polinaria,06:02.000,Parpadeo luces,4,Parpadean las luces con los sonidos del tambor,l
+8,Tambor,06:06.000,Luces ambiente,0,"Acaba el parpadeo, se mantienen unas luces ambiente",l
+9,Final,07:19.000,"Parpadeos luces amarilla, azul y roja",24,,l
+10,,,,0,,

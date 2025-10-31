@@ -1,0 +1,16 @@
+numero,nombre,pie,accion,duracion,detalles,tipo
+,Comienzo,Cuando las 5 bailarines estan colocado en el centro,"lanzar el audio ""Spiral""",0,en entera la musica se queda durante todo la compo,a
+,LA MAÑANA,Alina empeza a moverse.,"directamente despuès de lanzar la musica o a la vez si puedes poner una luz amarillo de ambiante procedente de la rejilla superior, continuamente y cada vez más hasta 00:16 (la voz de la cancion) despuès la luz se queda hasta 02:51",0,"la luz amarillo hace como una ambiante de la mañana, medio luz artificial medio luz natural.",l
+,miedo,Cuando la seguna musica de la pista empieza o cuando las 5 bailarines son en fila con las cabezas apoyadas unas en otras,efecto estroboscopo blanco (luces intermitentes) de 02:51 hasta 03:34,0,efecto de desilusion luz blanca de hospital,l
+,EL MEDIODIA,cuando los 5 bailarines saltan por diagonal atras,luz ambiante naranja de la rejilla superior de 03:35 hasta 04:17,0,la luz naranja una luz mas fuerte qul amarillo anterior,l
+,interrogacion,cada uno se levanta y hace un movimiento intermitente con su mano,"de nuevo el efecto estroboscopo blanco, (luces intermitentes) de 04:18 hasta 04:39",0,efecto de desilusion luz blanca de hospital,l
+,reunificacion,"los cinco bailarines forman un semicírculo, entrelazando sus dedos",luz ambiante naranja de la rejilla superior de 4:40 hasta 05:46,0,,l
+,carrera,Dante empeza a correr ,"de nuevo el efecto estroboscopo blanco, (luces intermitentes) de 05:47 hasta 06:30",0,hasta que todos los corredores se van,l
+,LA TARDE,Los Bailarines estan en grupo en el centro,una luz blanca que viene de la rejilla superior de 06:35 hasta 08:16,0,hasta que todos volven al centro pegado,l
+,LA NOCHE ,el grupo hace un movimiento con el brazo derecho,una luz rosa ambiante que viene de la rejilla de 08:20 hasta 09:29,0,se continua hasta que los bailarines tienen la cabez abajo,l
+,bugging,"Los bailarines hacen movimiento suelto por fuera del circulo y se juntan en los dos bounds del ""high"", cuatro veces","dos flash blanco en los bounds de los cuatros ""high"" cunado las bailarines se acercan en el centro para hacer un movimiento robotico seria una segunda en 08:47, 08:54, 09:02 y 09:09",0,"en cada boum boum de los cuatros ""high"" en la letra",l
+,explosion,los bailarines en emplazamiento triangulo hacen un movimiento de repeticion mas y mas rapido con la luz,flash blanco con el ritmo de la musica crescendo de 09:13 hasta 09:29,0,crescendo con la musica y el movimiento mas rapido,l
+,sensualidad,los bailarines tienes la cabeza abajo,estroboscopo de colores de 09:30 hasta 10:00,0,tipo discoteca,l
+,ternura,los bailarines estan en posicion fetal,de nuevo luz rosa de ambiante de 10:01 hasta 10:46,0,ambiente ternura,l
+,adrenalina,los bailarines hacen movimiento de swing abajo delante y arriba detras,flash blanco con el ritmo de la musica de 10:47 hasta 11:20 (fin de la musica),0,flash blanco tipo hopital,l
+,Fin,las bailarienes miran arriba,"oscuridad total, apague",0,,l

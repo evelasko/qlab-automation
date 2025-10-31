@@ -1,0 +1,74 @@
+[
+  {
+    "numero": "#",
+    "nombre": "Nombre",
+    "pie": "Pie",
+    "accion": "Acción",
+    "duracion": 0,
+    "detalles": "Detalles",
+    "tipo": "Type"
+  },
+  {
+    "numero": "1",
+    "nombre": "comienzo",
+    "pie": "cuando este colocado el cuadro",
+    "accion": "luz desde arriba para el cuadro",
+    "duracion": 240,
+    "detalles": "se coloca el cuadro",
+    "tipo": "l"
+  },
+  {
+    "numero": "2",
+    "nombre": "foco al cuadro",
+    "pie": "salen las trabajadoras",
+    "accion": "se enciende luz de cuadro y frontal ",
+    "duracion": 60,
+    "detalles": "el cuadro se enciende de golpe y las trabajadores progresivamente",
+    "tipo": "l"
+  },
+  {
+    "numero": "3",
+    "nombre": "intermedio, luz ambiente",
+    "pie": "salen del cuadro",
+    "accion": "se enciende otro foco para las del cuadro",
+    "duracion": 60,
+    "detalles": "igual",
+    "tipo": "l"
+  },
+  {
+    "numero": "4",
+    "nombre": "luz principal",
+    "pie": "se adelantan las del cuadro",
+    "accion": "se enciende una luz frontal",
+    "duracion": 20,
+    "detalles": "cuandomlas del cuadro pasan a primera fila",
+    "tipo": "l"
+  },
+  {
+    "numero": "5",
+    "nombre": "luz ambiente",
+    "pie": "cuando vuelven las del cuadro para atras",
+    "accion": "se enciende la luz de ambiente",
+    "duracion": 60,
+    "detalles": "se atrasan las del cuadro",
+    "tipo": "l"
+  },
+  {
+    "numero": "6",
+    "nombre": "Final",
+    "pie": "todas en el cuadro",
+    "accion": "se van a apagar todas las luces menos la del cuadro",
+    "duracion": 5,
+    "detalles": "cuando desaparezcan las trabajadoras",
+    "tipo": "l"
+  },
+  {
+    "numero": "7",
+    "nombre": "gran final",
+    "pie": "solo estan las del cuadro",
+    "accion": "se queda la luz del cuadro",
+    "duracion": 5,
+    "detalles": "estan solas las del cuadro",
+    "tipo": "l"
+  }
+]

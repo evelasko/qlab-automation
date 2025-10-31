@@ -1,0 +1,101 @@
+[
+  {
+    "numero": "#",
+    "nombre": "Nombre",
+    "pie": "Pie",
+    "accion": "Acción",
+    "duracion": 0,
+    "detalles": "Detalles",
+    "tipo": "type"
+  },
+  {
+    "numero": "1",
+    "nombre": "Inicio",
+    "pie": "Fin del audio de introducción",
+    "accion": "Reproducir audio compo daniela.mp3",
+    "duracion": 0,
+    "detalles": "Se reproduce el audio mientras las bailarinas están colocadas fuera de escena",
+    "tipo": "a"
+  },
+  {
+    "numero": "2",
+    "nombre": "Pregunta",
+    "pie": "Fin del audio de introducción",
+    "accion": "Se enciende una luz cenital",
+    "duracion": 0,
+    "detalles": "Se enciende la luz cenital en el centro del escenario vacío ",
+    "tipo": "l"
+  },
+  {
+    "numero": "3",
+    "nombre": "Venezuela",
+    "pie": "00:10.000",
+    "accion": "Apaga cenital enciende luz ambiente de dia",
+    "duracion": 12,
+    "detalles": "Se enciende progresivamente la luz (ambar) de ambiente de día",
+    "tipo": "l"
+  },
+  {
+    "numero": "4",
+    "nombre": "#Sádico",
+    "pie": "01:45.000",
+    "accion": "Fin luz ambiente encienden luces azules y blancas",
+    "duracion": 0,
+    "detalles": "Se encienden luces azules con luces blancas",
+    "tipo": "l"
+  },
+  {
+    "numero": "5",
+    "nombre": "Caracas en el 2000",
+    "pie": "03:36.000",
+    "accion": "Encienden luces amarillas",
+    "duracion": 8,
+    "detalles": "Se encienden progresivamente unas luces de tonalidades amarillas",
+    "tipo": "l"
+  },
+  {
+    "numero": "6",
+    "nombre": "Estadio",
+    "pie": "05:13.500",
+    "accion": "Encienden luces blancas",
+    "duracion": 0,
+    "detalles": "se encienden luces blancas como si fuese un estadio de beisbol",
+    "tipo": "l"
+  },
+  {
+    "numero": "7",
+    "nombre": "Juana Polinaria",
+    "pie": "06:02.000",
+    "accion": "Parpadeo luces",
+    "duracion": 4,
+    "detalles": "Parpadean las luces con los sonidos del tambor",
+    "tipo": "l"
+  },
+  {
+    "numero": "8",
+    "nombre": "Tambor",
+    "pie": "06:06.000",
+    "accion": "Luces ambiente",
+    "duracion": 0,
+    "detalles": "Acaba el parpadeo, se mantienen unas luces ambiente",
+    "tipo": "l"
+  },
+  {
+    "numero": "9",
+    "nombre": "Final",
+    "pie": "07:19.000",
+    "accion": "Parpadeos luces amarilla, azul y roja",
+    "duracion": 24,
+    "detalles": "",
+    "tipo": "l"
+  },
+  {
+    "numero": "10",
+    "nombre": "",
+    "pie": "",
+    "accion": "",
+    "duracion": 0,
+    "detalles": "",
+    "tipo": ""
+  }
+]
